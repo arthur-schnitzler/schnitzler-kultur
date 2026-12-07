@@ -310,6 +310,7 @@ pmb_id,entity_type,uri,domain
 31633,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb31633.html,schnitzler-kultur
 31635,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb31635.html,schnitzler-kultur
 31637,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb31637.html,schnitzler-kultur
+31639,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb31639.html,schnitzler-kultur
 31659,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb31659.html,schnitzler-kultur
 31663,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb31663.html,schnitzler-kultur
 31671,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb31671.html,schnitzler-kultur
@@ -490,7 +491,6 @@ pmb_id,entity_type,uri,domain
 34138,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb34138.html,schnitzler-kultur
 34233,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb34233.html,schnitzler-kultur
 34239,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb34239.html,schnitzler-kultur
-34251,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb34251.html,schnitzler-kultur
 34253,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb34253.html,schnitzler-kultur
 34284,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb34284.html,schnitzler-kultur
 34332,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb34332.html,schnitzler-kultur
@@ -625,6 +625,7 @@ pmb_id,entity_type,uri,domain
 76464,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb76464.html,schnitzler-kultur
 76466,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb76466.html,schnitzler-kultur
 76467,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb76467.html,schnitzler-kultur
+76471,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb76471.html,schnitzler-kultur
 76479,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb76479.html,schnitzler-kultur
 76482,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb76482.html,schnitzler-kultur
 76497,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb76497.html,schnitzler-kultur
@@ -2734,13 +2735,14 @@ pmb_id,entity_type,uri,domain
 420205,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb420205.html,schnitzler-kultur
 420221,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb420221.html,schnitzler-kultur
 420238,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb420238.html,schnitzler-kultur
-420408,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb420408.html,schnitzler-kultur
 420593,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb420593.html,schnitzler-kultur
 420669,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb420669.html,schnitzler-kultur
 420804,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb420804.html,schnitzler-kultur
 420966,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb420966.html,schnitzler-kultur
 623924,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb623924.html,schnitzler-kultur
 623927,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb623927.html,schnitzler-kultur
+625300,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb625300.html,schnitzler-kultur
+630758,bibl,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630758.html,schnitzler-kultur
 35068,event,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb35068.html,schnitzler-kultur
 35071,event,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb35071.html,schnitzler-kultur
 35077,event,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb35077.html,schnitzler-kultur
@@ -8976,7 +8978,12 @@ pmb_id,entity_type,uri,domain
 405512,event,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb405512.html,schnitzler-kultur
 405519,event,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb405519.html,schnitzler-kultur
 405561,event,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb405561.html,schnitzler-kultur
+459711,event,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb459711.html,schnitzler-kultur
 585719,event,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb585719.html,schnitzler-kultur
+625294,event,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb625294.html,schnitzler-kultur
+630605,event,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630605.html,schnitzler-kultur
+630620,event,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630620.html,schnitzler-kultur
+630647,event,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630647.html,schnitzler-kultur
 29205,org,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb29205.html,schnitzler-kultur
 29217,org,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb29217.html,schnitzler-kultur
 29236,org,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb29236.html,schnitzler-kultur
@@ -9242,6 +9249,7 @@ pmb_id,entity_type,uri,domain
 2196,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb2196.html,schnitzler-kultur
 2207,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb2207.html,schnitzler-kultur
 2211,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb2211.html,schnitzler-kultur
+2226,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb2226.html,schnitzler-kultur
 2229,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb2229.html,schnitzler-kultur
 2232,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb2232.html,schnitzler-kultur
 2235,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb2235.html,schnitzler-kultur
@@ -9454,6 +9462,7 @@ pmb_id,entity_type,uri,domain
 4532,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb4532.html,schnitzler-kultur
 4535,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb4535.html,schnitzler-kultur
 4540,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb4540.html,schnitzler-kultur
+4551,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb4551.html,schnitzler-kultur
 4693,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb4693.html,schnitzler-kultur
 4697,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb4697.html,schnitzler-kultur
 4781,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb4781.html,schnitzler-kultur
@@ -10611,6 +10620,7 @@ pmb_id,entity_type,uri,domain
 15292,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb15292.html,schnitzler-kultur
 15298,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb15298.html,schnitzler-kultur
 15309,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb15309.html,schnitzler-kultur
+15313,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb15313.html,schnitzler-kultur
 15315,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb15315.html,schnitzler-kultur
 15321,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb15321.html,schnitzler-kultur
 15340,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb15340.html,schnitzler-kultur
@@ -10713,6 +10723,8 @@ pmb_id,entity_type,uri,domain
 16560,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb16560.html,schnitzler-kultur
 16608,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb16608.html,schnitzler-kultur
 16654,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb16654.html,schnitzler-kultur
+16658,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb16658.html,schnitzler-kultur
+16670,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb16670.html,schnitzler-kultur
 16672,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb16672.html,schnitzler-kultur
 16704,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb16704.html,schnitzler-kultur
 16737,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb16737.html,schnitzler-kultur
@@ -11012,6 +11024,7 @@ pmb_id,entity_type,uri,domain
 20960,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb20960.html,schnitzler-kultur
 20969,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb20969.html,schnitzler-kultur
 20974,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb20974.html,schnitzler-kultur
+21028,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb21028.html,schnitzler-kultur
 21050,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb21050.html,schnitzler-kultur
 21063,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb21063.html,schnitzler-kultur
 21075,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb21075.html,schnitzler-kultur
@@ -11095,6 +11108,7 @@ pmb_id,entity_type,uri,domain
 22055,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb22055.html,schnitzler-kultur
 22062,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb22062.html,schnitzler-kultur
 22064,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb22064.html,schnitzler-kultur
+22098,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb22098.html,schnitzler-kultur
 22103,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb22103.html,schnitzler-kultur
 22115,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb22115.html,schnitzler-kultur
 22130,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb22130.html,schnitzler-kultur
@@ -11641,6 +11655,7 @@ pmb_id,entity_type,uri,domain
 95867,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb95867.html,schnitzler-kultur
 96144,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb96144.html,schnitzler-kultur
 96205,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb96205.html,schnitzler-kultur
+96340,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb96340.html,schnitzler-kultur
 96564,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb96564.html,schnitzler-kultur
 96613,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb96613.html,schnitzler-kultur
 96798,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb96798.html,schnitzler-kultur
@@ -11717,6 +11732,7 @@ pmb_id,entity_type,uri,domain
 114365,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb114365.html,schnitzler-kultur
 114449,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb114449.html,schnitzler-kultur
 114598,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb114598.html,schnitzler-kultur
+114666,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb114666.html,schnitzler-kultur
 114705,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb114705.html,schnitzler-kultur
 114810,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb114810.html,schnitzler-kultur
 114855,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb114855.html,schnitzler-kultur
@@ -13455,6 +13471,7 @@ pmb_id,entity_type,uri,domain
 194451,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb194451.html,schnitzler-kultur
 194454,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb194454.html,schnitzler-kultur
 194480,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb194480.html,schnitzler-kultur
+194558,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb194558.html,schnitzler-kultur
 194701,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb194701.html,schnitzler-kultur
 195027,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb195027.html,schnitzler-kultur
 195221,person,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb195221.html,schnitzler-kultur
@@ -13707,6 +13724,7 @@ pmb_id,entity_type,uri,domain
 874,place,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb874.html,schnitzler-kultur
 883,place,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb883.html,schnitzler-kultur
 886,place,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb886.html,schnitzler-kultur
+895,place,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb895.html,schnitzler-kultur
 911,place,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb911.html,schnitzler-kultur
 946,place,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb946.html,schnitzler-kultur
 955,place,https://schnitzler-kultur.acdh.oeaw.ac.at/pmb955.html,schnitzler-kultur
