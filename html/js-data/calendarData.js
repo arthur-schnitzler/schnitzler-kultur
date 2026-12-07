@@ -3885,6 +3885,9 @@ var calendarData = [
     "name": "Aufführung von Die Donaunixe. Ballett in fünf Bildern, 21.8.1892", "startDate": "1892-08-21", "id": "pmb208568.html", "type": "Theateraufführung"
   },
   {
+    "name": "Private Lesung von Der Tod des Tizian, 31.8.1892", "startDate": "1892-08-31", "id": "pmb630620.html", "type": "Private Lesung"
+  },
+  {
     "name": "Private Lesung von Abschiedssouper, Weihnachts-Einkäufe, Episode, Gedichte, 2.9.1892", "startDate": "1892-09-02", "id": "pmb192375.html", "type": "Private Lesung"
   },
   {
@@ -4117,6 +4120,9 @@ var calendarData = [
   },
   {
     "name": "Vereinstreffen Saubermänner, 19.4.1893", "startDate": "1893-04-19", "id": "pmb94343.html", "type": "Vereinstreffen"
+  },
+  {
+    "name": "Private Lesung von Der Thor und der Tod, 23.4.1893", "startDate": "1893-04-23", "id": "pmb630605.html", "type": "Private Lesung"
   },
   {
     "name": "Besuch des Vivariums, 14.5.1893", "startDate": "1893-05-14", "id": "pmb297408.html", "type": "Museumsbesuch"
@@ -4384,6 +4390,9 @@ var calendarData = [
   },
   {
     "name": "Private Lesung von Alkandi’s Lied, 23.2.1894", "startDate": "1894-02-23", "id": "pmb193024.html", "type": "Private Lesung"
+  },
+  {
+    "name": "Private Lesung von Alkestis; [Novellette], 25.2.1894", "startDate": "1894-02-25", "id": "pmb630647.html", "type": "Private Lesung"
   },
   {
     "name": "Aufführung von Die Liebe von heut', 28.2.1894", "startDate": "1894-02-28", "id": "pmb208657.html", "type": "Theateraufführung"
@@ -6178,6 +6187,9 @@ var calendarData = [
   },
   {
     "name": "Aufführung von Weh dem, der lügt!, 16.4.1898", "startDate": "1898-04-16", "id": "pmb209011.html", "type": "Theateraufführung"
+  },
+  {
+    "name": "Aufführung von Liebelei, 20.4.1898", "startDate": "1898-04-20", "id": "pmb459711.html", "type": "Theateraufführung"
   },
   {
     "name": "Aufführung von Die Wildente, 24.4.1898", "startDate": "1898-04-24", "id": "pmb209012.html", "type": "Theateraufführung"
@@ -9244,6 +9256,9 @@ var calendarData = [
   },
   {
     "name": "Besuch des Kaiserpanoramas [Wien, Schubertring 4], 18.10.1907", "startDate": "1907-10-18", "id": "pmb297759.html", "type": "Panoramabesuch"
+  },
+  {
+    "name": "Private Lesung von Föhn, 19.10.1907", "startDate": "1907-10-19", "id": "pmb625294.html", "type": "Private Lesung"
   },
   {
     "name": "Private Lesung von Der Weg ins Freie [4. Kapitel], 20.10.1907", "startDate": "1907-10-20", "id": "pmb246807.html", "type": "Private Lesung"
