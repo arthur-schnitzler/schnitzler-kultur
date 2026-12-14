@@ -5067,7 +5067,7 @@ var calendarData = [
     "name": "Uraufführung von Liebelei, Premiere von Rechte der Seele, 9.10.1895", "startDate": "1895-10-09", "id": "pmb35203.html", "type": "Theateruraufführung"
   },
   {
-    "name": "2. Aufführung von Liebelei, 10.10.1895", "startDate": "1895-10-10", "id": "pmb42426.html", "type": "Theateraufführung"
+    "name": "2. Aufführung von Liebelei; Rechte der Seele, 10.10.1895", "startDate": "1895-10-10", "id": "pmb42426.html", "type": "Theateraufführung"
   },
   {
     "name": "Aufführung von Der Rabenvater. Schwank in drei Akten, 11.10.1895", "startDate": "1895-10-11", "id": "pmb208782.html", "type": "Theateraufführung"
@@ -5082,7 +5082,7 @@ var calendarData = [
     "name": "Aufführung von Tutti frutti, 17.10.1895", "startDate": "1895-10-17", "id": "pmb199353.html", "type": "Varieté"
   },
   {
-    "name": "5. Aufführung von Liebelei, 20.10.1895", "startDate": "1895-10-20", "id": "pmb199362.html", "type": "Theateraufführung"
+    "name": "5. Aufführung von Rechte der Seele; Liebelei, 20.10.1895", "startDate": "1895-10-20", "id": "pmb199362.html", "type": "Theateraufführung"
   },
   {
     "name": "Aufführung von Der letzte Brief, 23.10.1895", "startDate": "1895-10-23", "id": "pmb208783.html", "type": "Theateraufführung"
@@ -5136,7 +5136,7 @@ var calendarData = [
     "name": "Aufführung von Hanneles Himmelfahrt. Traumdichtung in zwei Teilen, Tabarin, 23.11.1895", "startDate": "1895-11-23", "id": "pmb208793.html", "type": "Theateraufführung"
   },
   {
-    "name": "11. Aufführung von Liebelei, 24.11.1895", "startDate": "1895-11-24", "id": "pmb208794.html", "type": "Theateraufführung"
+    "name": "11. Aufführung von Liebelei; Rechte der Seele, 24.11.1895", "startDate": "1895-11-24", "id": "pmb208794.html", "type": "Theateraufführung"
   },
   {
     "name": "Aufführung von Die Meistersinger von Nürnberg, 25.11.1895", "startDate": "1895-11-25", "id": "pmb208795.html", "type": "Opernaufführung"
@@ -6285,6 +6285,9 @@ var calendarData = [
     "name": "Besuch des Alten Joanneums, 14.7.1898", "startDate": "1898-07-14", "id": "pmb297444.html", "type": "Museumsbesuch"
   },
   {
+    "name": "Private Lesung von Der Tod Georgs [3. Kapitel], 28.7.1898", "startDate": "1898-07-28", "id": "pmb630791.html", "type": "Private Lesung"
+  },
+  {
     "name": "Besuch des Carolino Augusteum, 30.7.1898", "startDate": "1898-07-30", "id": "pmb297447.html", "type": "Museumsbesuch"
   },
   {
@@ -6385,6 +6388,9 @@ var calendarData = [
   },
   {
     "name": "Aufführung von Wie man Männer fesselt, 29.10.1898", "startDate": "1898-10-29", "id": "pmb209038.html", "type": "Theateraufführung"
+  },
+  {
+    "name": "Private Lesung von Der Abenteurer und die Sängerin, 30.10.1898", "startDate": "1898-10-30", "id": "pmb630801.html", "type": "Private Lesung"
   },
   {
     "name": "Aufführung von Die gute Partie, 5.11.1898", "startDate": "1898-11-05", "id": "pmb209039.html", "type": "Theateraufführung"
