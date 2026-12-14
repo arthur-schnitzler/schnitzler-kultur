@@ -41,7 +41,7 @@
     <revisionDesc>
       
           
-      <change when-iso="2026-12-07">serialized</change>
+      <change when-iso="2026-12-14">serialized</change>
       
        
     </revisionDesc>
@@ -7252,8 +7252,14 @@
   
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb211366.html</idno>
           
+  
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/33192|https://ibsenstage.hf.uio.no/pages/organisation/33081</idno>
+          
 
           <listBibl>
+            
+    
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             
     
             <bibl type="collections" n="24">manually created entity</bibl>
@@ -8400,8 +8406,14 @@
   
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb200360.html</idno>
           
+  
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/33168</idno>
+          
 
           <listBibl>
+            
+    
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             
     
             <bibl type="collections" n="24">manually created entity</bibl>
@@ -11779,6 +11791,9 @@
   
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb195432.html</note>
             
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/14343</note>
+            
 
           </location>
           
@@ -11794,8 +11809,14 @@
   
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb169129.html</idno>
           
+  
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/33584</idno>
+          
 
           <listBibl>
+            
+    
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             
     
             <bibl type="collections" n="24">manually created entity</bibl>
@@ -12463,6 +12484,9 @@
   
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb37.html</note>
             
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/12211</note>
+            
 
           </location>
           
@@ -12770,6 +12794,18 @@
           
   
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb142554.html</idno>
+          
+  
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/33209</idno>
+          
+
+          <listBibl>
+            
+    
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+            
+
+          </listBibl>
           
 
           <note type="apis_dates">
@@ -14444,6 +14480,9 @@
             
   
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb118.html</note>
+            
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/12472</note>
             
 
           </location>
@@ -16377,6 +16416,9 @@
             
   
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb520.html</note>
+            
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/12456</note>
             
 
           </location>
@@ -18771,7 +18813,7 @@
         <org xml:id="pmb45434">
           
   
-          <orgName>Neues Theater</orgName>
+          <orgName>Neues Theater [Berlin]</orgName>
           
   
           <desc type="entity_type">Theater</desc>
@@ -18896,11 +18938,17 @@
   
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb45434.html</idno>
           
+  
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/33174</idno>
+          
 
           <listBibl>
             
     
             <bibl type="collections" n="86">Arthur Schnitzler (DLA-Marbach)</bibl>
+            
+    
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             
     
             <bibl type="collections" n="5">Karl Kraus: Rechtsakten</bibl>
@@ -19233,6 +19281,9 @@
             
   
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb40.html</note>
+            
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13060</note>
             
 
           </location>
@@ -20267,6 +20318,9 @@
   
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb40.html</note>
             
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13060</note>
+            
 
           </location>
           
@@ -20315,11 +20369,17 @@
   
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb39689.html</idno>
           
+  
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/34781</idno>
+          
 
           <listBibl>
             
     
             <bibl type="collections" n="85">Arthur Schnitzler und der S. Fischer Verlag, Briefdatenbank</bibl>
+            
+    
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             
     
             <bibl type="collections" n="5">Karl Kraus: Rechtsakten</bibl>
@@ -20444,6 +20504,9 @@
             
   
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb77.html</note>
+            
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/14031</note>
             
 
           </location>
@@ -20861,6 +20924,9 @@
             
   
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb60854.html</note>
+            
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/18951</note>
             
 
           </location>
@@ -21317,6 +21383,9 @@
             <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/1209/</note>
             
   
+            <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/43280/</note>
+            
+  
             <note type="IDNO" subtype="wikidata">http://www.wikidata.org/entity/Q1703110</note>
             
   
@@ -21326,10 +21395,19 @@
             <note type="IDNO" subtype="wikipedia">https://de.wikipedia.org/wiki/Lustspielkino</note>
             
   
+            <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb43280.html</note>
+            
+  
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb1209.html</note>
             
   
+            <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb43280.html</note>
+            
+  
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb1209.html</note>
+            
+  
+            <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb43280.html</note>
             
   
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb1209.html</note>
@@ -21554,6 +21632,9 @@
             
   
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb34399.html</note>
+            
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/14137</note>
             
 
           </location>
@@ -23139,6 +23220,9 @@
   
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb37.html</note>
             
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/12211</note>
+            
 
           </location>
           
@@ -24227,6 +24311,9 @@
   
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb20.html</note>
             
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13562</note>
+            
 
           </location>
           
@@ -24355,22 +24442,43 @@
           <location type="located_in_place">
             
   
-            <placeName key="pmb43280">Jantsch-Theater</placeName>
+            <placeName key="pmb1209">Lustspieltheater [Wien]</placeName>
             
   
-            <geo>48,217566 16,3957</geo>
+            <geo>48,21766 16,3957</geo>
+            
+  
+            <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/1209/</note>
             
   
             <note type="IDNO" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/43280/</note>
             
   
+            <note type="IDNO" subtype="wikidata">http://www.wikidata.org/entity/Q1703110</note>
+            
+  
+            <note type="IDNO" subtype="wiengeschichtewiki">https://www.geschichtewiki.wien.gv.at/F%C3%BCrsttheater</note>
+            
+  
+            <note type="IDNO" subtype="wikipedia">https://de.wikipedia.org/wiki/Lustspielkino</note>
+            
+  
             <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb43280.html</note>
+            
+  
+            <note type="IDNO" subtype="wienerschnitzler">https://wienerschnitzler.org/pmb1209.html</note>
             
   
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb43280.html</note>
             
   
+            <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb1209.html</note>
+            
+  
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb43280.html</note>
+            
+  
+            <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb1209.html</note>
             
 
           </location>
@@ -24518,7 +24626,7 @@
           <location type="located_in_place">
             
   
-            <placeName key="pmb48198">Redoutensäle</placeName>
+            <placeName key="pmb48198">Redoutensäle [Hofburg]</placeName>
             
   
             <geo>48,206783 16,366551</geo>
@@ -24628,6 +24736,15 @@
   
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb14.html</note>
             
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13832</note>
+            
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/14147</note>
+            
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/13832|https://ibsenstage.hf.uio.no/pages/venue/14147</note>
+            
 
           </location>
           
@@ -24654,6 +24771,9 @@
             
   
             <note type="IDNO" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb185621.html</note>
+            
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/20773</note>
             
 
           </location>
@@ -24694,6 +24814,9 @@
   
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb36247.html</idno>
           
+  
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/32678|https://ibsenstage.hf.uio.no/pages/organisation/32843</idno>
+          
 
           <listBibl>
             
@@ -24702,6 +24825,9 @@
             
     
             <bibl type="collections" n="85">Arthur Schnitzler und der S. Fischer Verlag, Briefdatenbank</bibl>
+            
+    
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             
     
             <bibl type="collections" n="5">Karl Kraus: Rechtsakten</bibl>
@@ -24884,11 +25010,17 @@
   
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb35597.html</idno>
           
+  
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/32597</idno>
+          
 
           <listBibl>
             
     
             <bibl type="collections" n="85">Arthur Schnitzler und der S. Fischer Verlag, Briefdatenbank</bibl>
+            
+    
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             
     
             <bibl type="collections" n="5">Karl Kraus: Rechtsakten</bibl>
@@ -25228,6 +25360,9 @@
   
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb35053.html</idno>
           
+  
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/33854</idno>
+          
 
           <listBibl>
             
@@ -25236,6 +25371,9 @@
             
     
             <bibl type="collections" n="85">Arthur Schnitzler und der S. Fischer Verlag, Briefdatenbank</bibl>
+            
+    
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
             
     
             <bibl type="collections" n="5">Karl Kraus: Rechtsakten</bibl>
@@ -27957,6 +28095,18 @@
   
           <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb29767.html</idno>
           
+  
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/organisation/33213</idno>
+          
+
+          <listBibl>
+            
+    
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+            
+
+          </listBibl>
+          
 
           <note type="apis_dates">
             
@@ -28990,6 +29140,9 @@
             
   
             <note type="IDNO" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb280.html</note>
+            
+  
+            <note type="IDNO" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/venue/14141</note>
             
 
           </location>
