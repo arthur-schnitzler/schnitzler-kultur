@@ -12,7 +12,7 @@
            </sourceDesc>
         </fileDesc>
        <revisionDesc>
-          <change when-iso="2026-12-06">serialized</change>
+          <change when-iso="2026-12-14">serialized</change>
        </revisionDesc>
     </teiHeader>
     <text>
@@ -1241,9 +1241,9 @@
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
                 <location>
-                    <geo>48,217566 16,3957</geo>
+                    <geo>48,21766 16,3957</geo>
                 </location>
             </place>
         </listPlace>
@@ -4186,9 +4186,9 @@
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
                 <location>
-                    <geo>48,217566 16,3957</geo>
+                    <geo>48,21766 16,3957</geo>
                 </location>
             </place>
         </listPlace>
@@ -13764,9 +13764,9 @@
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
                 <location>
-                    <geo>48,217566 16,3957</geo>
+                    <geo>48,21766 16,3957</geo>
                 </location>
             </place>
         </listPlace>
@@ -16608,9 +16608,9 @@
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
                 <location>
-                    <geo>48,217566 16,3957</geo>
+                    <geo>48,21766 16,3957</geo>
                 </location>
             </place>
         </listPlace>
@@ -16905,9 +16905,9 @@
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
                 <location>
-                    <geo>48,217566 16,3957</geo>
+                    <geo>48,21766 16,3957</geo>
                 </location>
             </place>
         </listPlace>
@@ -17118,9 +17118,9 @@
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
                 <location>
-                    <geo>48,217566 16,3957</geo>
+                    <geo>48,21766 16,3957</geo>
                 </location>
             </place>
         </listPlace>
@@ -19873,9 +19873,9 @@
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
                 <location>
-                    <geo>48,217566 16,3957</geo>
+                    <geo>48,21766 16,3957</geo>
                 </location>
             </place>
         </listPlace>
@@ -20181,9 +20181,9 @@
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
                 <location>
-                    <geo>48,217566 16,3957</geo>
+                    <geo>48,21766 16,3957</geo>
                 </location>
             </place>
         </listPlace>
@@ -20398,7 +20398,7 @@
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+                <title key="pmb30937">Le nozze di Figaro KV 492</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -28458,7 +28458,7 @@
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+                <title key="pmb30937">Le nozze di Figaro KV 492</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -31374,9 +31374,11 @@
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/6666ad0dcd334071f7951731</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18901024&amp;seite=1</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18901024&amp;seite=1</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78292#pmb208415</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
     <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -31387,6 +31389,96 @@
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb307537">Adam, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb179262">Bella, Emilie</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633741">Bella, Maria</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb170704">Bleibtreu, Sigmund</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb116978">Ernest, Ludwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb27829">Fiala, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb307905">Füller, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633893">Färber, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2484">Gabillon, Ludwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb307961">Gruder, Moritz Siegwart</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb17889">Hartmann, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb17984">Hebbel, Therese</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634069">Krastel, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634219">Perak, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb176897">Rüden, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2680">Schratt, Katharina</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb308679">Schäffer, Lothar</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12746">Schöne, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb25031">Slanar, Gustav</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12809">Sonnenthal, Adolf von</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb22649">Poestion, Josef Calasanz</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -38499,6 +38591,7 @@
     </event><event xml:id="pmb630620" when-iso="1892-08-31">
         <eventName n="Private Lesung">Private Lesung von Der Tod des Tizian, 31.8.1892</eventName>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630620/</idno>
+    <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630620.html</idno>
     <listBibl>
     <bibl type="collections" n="24">manually created entity</bibl>
 </listBibl>
@@ -41004,6 +41097,7 @@
     </event><event xml:id="pmb630605" when-iso="1893-04-23">
         <eventName n="Private Lesung">Private Lesung von Der Thor und der Tod, 23.4.1893</eventName>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630605/</idno>
+    <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630605.html</idno>
     <listBibl>
     <bibl type="collections" n="24">manually created entity</bibl>
 </listBibl>
@@ -41477,7 +41571,7 @@
                 <persName key="pmb2150">Bauer, Julius</persName>
             </person>
             <person role="hat teilnehmend">
-                <persName key="pmb11036">Burckhard, Max Eugen</persName>
+                <persName key="pmb11036">Burckhard, Max</persName>
             </person>
             <person role="hat teilnehmend">
                 <persName key="pmb10815">Bahr, Hermann</persName>
@@ -41623,7 +41717,7 @@
                 <persName key="pmb7280">Fronz, Oskar</persName>
             </person>
             <person role="hat mitwirkend">
-                <persName key="pmb156901">Greißnegger, Ernst</persName>
+                <persName key="pmb114272">Greisnegger, Ernst</persName>
             </person>
             <person role="hat mitwirkend">
                 <persName key="pmb4127">Meixner, Julius</persName>
@@ -43306,8 +43400,11 @@
             </listOrg>
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/208639/</idno>
+    <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/456102/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb208639.html</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61ad0d3ced60fbe1daeb4</idno>
+    <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/66698493cd334071f7ceeafe</idno>
+    <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18940107&amp;seite=2</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18940107&amp;seite=2</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
@@ -43315,7 +43412,7 @@
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb76668">Der Wunsch</title>
+                <title key="pmb76668">Der Wunsch. Märchenspiel in einem Akt</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
             <bibl>
@@ -44274,6 +44371,7 @@
     </event><event xml:id="pmb630647" when-iso="1894-02-25">
         <eventName n="Private Lesung">Private Lesung von Alkestis; [Novellette], 25.2.1894</eventName>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630647/</idno>
+    <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630647.html</idno>
     <listBibl>
     <bibl type="collections" n="24">manually created entity</bibl>
 </listBibl>
@@ -46713,9 +46811,11 @@
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61ad6d3ced60fbe1dc3ab</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18941029&amp;seite=1</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18941029&amp;seite=1</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78626#pmb208697</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
     <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -46726,6 +46826,69 @@
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb29160">Bauer, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb6173">Baumeister, Bernhard</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633780">Brantsch, Leopoldine</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2446">Devrient, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11860">Kallina, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb114999">Kratz, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb23918">Salten, Ottilie</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12265">Mitterwurzer, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12714">Schreiner, Jakob</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634535">Eckert, Marie von</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb179819">Wagner, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb13031">Walbeck, Fanny</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb157010">Lange, Wilhelm</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -48673,9 +48836,11 @@
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb208731.html</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666ad3fdcd334071f7e9b87e</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18950219&amp;seite=1</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94942#pmb208731</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
     <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -48686,6 +48851,90 @@
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633721">Arnau, Carl</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb178468">Bayer, Friedrich Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb116978">Ernest, Ludwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633891">Fuchs, Carl</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb307964">Gunther, Oswald Mathias</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb17889">Hartmann, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633958">Hassan, Sophie</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb18595">Hruby, Elisabeth</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb20373">Lewinsky, Olga</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634219">Perak, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634276">Robert, Emmerich</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb23683">Rottmann, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb176897">Rüden, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634297">Röckel, Louisabeth</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12714">Schreiner, Jakob</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb25031">Slanar, Gustav</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb181425">Stätter, Philipp</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb13180">Zeska, Carl von</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb64898">Strodtmann, Adolf Heinrich</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -48742,19 +48991,43 @@
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb208733.html</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61ad9d3ced60fbe1dceba</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18950227&amp;seite=1</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78666#pmb208733</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
     <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
                 <title key="pmb77003">Klein Eyolf. Schauspiel in drei Aufzügen</title>
                 <note type="relation-type">ist Premiere von</note>
             </bibl>
+            <bibl>
+                <title key="pmb133727">Klein Eyolf. (Schauspiel in drei Aufzügen von Henrik Ibsen. Zum ersten Male aufgeführt im Burgtheater am 27. Februar)</title>
+                <note type="relation-type">wird rezensiert in</note>
+            </bibl>
         </listBibl>
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb17000">Gerzhofer, Camilla</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2850">Hohenfels, Stella</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12265">Mitterwurzer, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12618">Sandrock, Adele</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -50671,7 +50944,7 @@
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+                <title key="pmb30937">Le nozze di Figaro KV 492</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -50957,9 +51230,9 @@
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
                 <location>
-                    <geo>48,217566 16,3957</geo>
+                    <geo>48,21766 16,3957</geo>
                 </location>
             </place>
         </listPlace>
@@ -51422,9 +51695,12 @@
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/35203/</idno>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457551/</idno>
+    <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457554/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb35203.html</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61ad9d3ced60fbe1dd1df</idno>
+    <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61adbd3ced60fbe1dd7fc</idno>
     <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb35203.html</idno>
+    <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951009&amp;seite=1</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951009&amp;seite=1</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
@@ -51591,7 +51867,7 @@
             </place>
         </listPlace>
     </event><event xml:id="pmb42426" when-iso="1895-10-10">
-        <eventName n="Theateraufführung">2. Aufführung von Liebelei, 10.10.1895</eventName>
+        <eventName n="Theateraufführung">2. Aufführung von Liebelei; Rechte der Seele, 10.10.1895</eventName>
         <note type="listorg">
             <listOrg>
                 <org role="veranstaltet von">
@@ -51600,10 +51876,13 @@
             </listOrg>
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/42426/</idno>
+    <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457557/</idno>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457560/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb42426.html</idno>
+    <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af1d0cd334071f7ec1f50</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af1e0cd334071f7ec20d1</idno>
     <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb42426.html</idno>
+    <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951010&amp;seite=1</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951010&amp;seite=1</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951010&amp;seite=1</idno>
     <listBibl>
@@ -51730,10 +52009,13 @@
             </listOrg>
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/199341/</idno>
+    <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457578/</idno>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457581/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb199341.html</idno>
+    <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af52dcd334071f7ec6738</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af544cd334071f7ec68e9</idno>
     <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb199341.html</idno>
+    <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951015&amp;seite=1</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951015&amp;seite=1</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951015&amp;seite=1</idno>
     <listBibl>
@@ -51814,7 +52096,7 @@
             </place>
         </listPlace>
     </event><event xml:id="pmb199362" when-iso="1895-10-20">
-        <eventName n="Theateraufführung">5. Aufführung von Liebelei, 20.10.1895</eventName>
+        <eventName n="Theateraufführung">5. Aufführung von Rechte der Seele; Liebelei, 20.10.1895</eventName>
         <note type="listorg">
             <listOrg>
                 <org role="veranstaltet von">
@@ -51823,9 +52105,12 @@
             </listOrg>
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/199362/</idno>
+    <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457596/</idno>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457599/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb199362.html</idno>
+    <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af820cd334071f7eca571</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666af82fcd334071f7eca6a0</idno>
+    <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951020&amp;seite=2</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951020&amp;seite=2</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951020&amp;seite=2</idno>
     <listBibl>
@@ -51834,6 +52119,10 @@
     <bibl type="collections" n="24">manually created entity</bibl>
 </listBibl>
         <listBibl>
+            <bibl>
+                <title key="pmb31711">Rechte der Seele. Schauspiel in einem Act</title>
+                <note type="relation-type">ist Aufführung von</note>
+            </bibl>
             <bibl>
                 <title key="pmb29917">Liebelei. Schauspiel in drei Akten</title>
                 <note type="relation-type">ist Aufführung von</note>
@@ -51918,9 +52207,9 @@
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
                 <location>
-                    <geo>48,217566 16,3957</geo>
+                    <geo>48,21766 16,3957</geo>
                 </location>
             </place>
         </listPlace>
@@ -52482,7 +52771,7 @@
             </place>
         </listPlace>
     </event><event xml:id="pmb208794" when-iso="1895-11-24">
-        <eventName n="Theateraufführung">11. Aufführung von Liebelei, 24.11.1895</eventName>
+        <eventName n="Theateraufführung">11. Aufführung von Liebelei; Rechte der Seele, 24.11.1895</eventName>
         <note type="listorg">
             <listOrg>
                 <org role="veranstaltet von">
@@ -52491,9 +52780,12 @@
             </listOrg>
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/208794/</idno>
+    <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457722/</idno>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/457725/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb208794.html</idno>
+    <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b2cdecd334071f7f0eb5b</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666b2d04cd334071f7f0ee5d</idno>
+    <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951124&amp;seite=1</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951124&amp;seite=1</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18951124&amp;seite=1</idno>
     <listBibl>
@@ -54275,7 +54567,7 @@
                 <note type="relation-type">ist Premiere von</note>
             </bibl>
             <bibl>
-                <title key="pmb78370">Freudlose Liebe</title>
+                <title key="pmb78370">Freudlose Liebe. Schauspiel in drei Akten</title>
                 <note type="relation-type">ist Premiere von</note>
             </bibl>
         </listBibl>
@@ -55334,10 +55626,13 @@
             </listOrg>
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/168391/</idno>
+    <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458262/</idno>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/458265/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb168391.html</idno>
+    <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c6630cd334071f7096054</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c6648cd334071f70962b2</idno>
     <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb168391.html</idno>
+    <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960609&amp;seite=1</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960609&amp;seite=1</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18960609&amp;seite=1</idno>
     <listBibl>
@@ -57948,9 +58243,11 @@
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb208895.html</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61adfd3ced60fbe1de9c4</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18970116&amp;seite=1</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78780#pmb208895</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
     <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -57961,6 +58258,57 @@
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12265">Mitterwurzer, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12618">Sandrock, Adele</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12746">Schöne, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb26651">Walter, Erich von</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb93012">Borch, Marie von</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -57999,7 +58347,7 @@
         </listBibl>
         <listPerson>
             <person role="hat mitwirkend">
-                <persName key="pmb11036">Burckhard, Max Eugen</persName>
+                <persName key="pmb11036">Burckhard, Max</persName>
             </person>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
@@ -58454,7 +58802,7 @@
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/35071/</idno>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/208907/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb35071.html</idno>
-    <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb208907.html</idno>
+    <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb35071.html</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
 </listBibl>
@@ -62451,7 +62799,7 @@
         </listBibl>
         <listPerson>
             <person role="hat teilnehmend">
-                <persName key="pmb11036">Burckhard, Max Eugen</persName>
+                <persName key="pmb11036">Burckhard, Max</persName>
             </person>
             <person role="hat mitwirkend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
@@ -63332,7 +63680,7 @@
 </listBibl>
         <listPerson>
             <person role="hat teilnehmend">
-                <persName key="pmb11036">Burckhard, Max Eugen</persName>
+                <persName key="pmb11036">Burckhard, Max</persName>
             </person>
             <person role="hat teilnehmend">
                 <persName key="pmb10815">Bahr, Hermann</persName>
@@ -64108,19 +64456,54 @@
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209008.html</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61ae2d3ced60fbe1df423</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18980326&amp;seite=2</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78964#pmb209008</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
     <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen  |</title>
+                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen</title>
                 <note type="relation-type">ist Premiere von</note>
             </bibl>
         </listBibl>
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633780">Brantsch, Leopoldine</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633840">Emmerich, Robert</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb18412">Hofmeister, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2850">Hohenfels, Stella</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2252">Medelsky, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12268">Mitterwurzer, Wilhelmine</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12746">Schöne, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb179819">Wagner, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb65077">Ibsen, Sigurd</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -64286,6 +64669,7 @@
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/459711/</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c0cb3cd334071f7023c8e</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18980420&amp;seite=1</idno>
+    <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb459711.html</idno>
     <listBibl>
     <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
 </listBibl>
@@ -64316,14 +64700,16 @@
         <note type="listorg">
             <listOrg>
                 <org role="veranstaltet von">
-                    <orgName key="pmb45434">Neues Theater</orgName>
+                    <orgName key="pmb45434">Neues Theater [Berlin]</orgName>
                 </org>
             </listOrg>
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209012/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209012.html</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94621#pmb209012</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -64337,6 +64723,54 @@
             </person>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2859">Arnold, Victor</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb63404">Bertens, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633802">Conrad, Maurice</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633848">Ernst, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633942">Hachmann-Zipser, Martha</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2601">Jarno, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634070">Krause, Moritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634104">Leibinger, Franz</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb117633">Pauli, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634221">Petza, Joseph</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634340">Schulz, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634349">Schwellach, Armin</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634455">Wallendt, Gusti</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634477">Werner, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634510">Worms, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb299896">Brausewetter, Ernst</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -64460,9 +64894,13 @@
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209016.html</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/666c13d3cd334071f702cfe2</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=wtz&amp;datum=18980501&amp;seite=1</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78321#pmb209016</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94940#pmb209016</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78321#pmb209016|https://ibsenstage.hf.uio.no/pages/event/94940#pmb209016</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
     <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -64473,6 +64911,90 @@
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb13353">Altmann, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb29160">Bauer, Anna</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb178468">Bayer, Friedrich Wilhelm</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb10959">Bleibtreu, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb119252">Engels, Gustav Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633891">Fuchs, Carl</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb307964">Gunther, Oswald Mathias</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb18412">Hofmeister, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb18595">Hruby, Elisabeth</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb20373">Lewinsky, Olga</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12099">Loewe, Konrad</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634182">Müller, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634219">Perak, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634276">Robert, Emmerich</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb176897">Rüden, Friedrich</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12714">Schreiner, Jakob</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb181425">Stätter, Philipp</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb116825">Witte, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb13180">Zeska, Carl von</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634487">Wilhelm, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb64898">Strodtmann, Adolf Heinrich</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -65275,6 +65797,37 @@
                 <placeName role="veranstaltet in" key="pmb200910">Altes Joanneum</placeName>
                 <location>
                     <geo>47,0688 15,4381</geo>
+                </location>
+            </place>
+        </listPlace>
+    </event><event xml:id="pmb630791" when-iso="1898-07-28">
+        <eventName n="Private Lesung">Private Lesung von Der Tod Georgs [3. Kapitel], 28.7.1898</eventName>
+    <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630791/</idno>
+    <listBibl>
+    <bibl type="collections" n="24">manually created entity</bibl>
+</listBibl>
+        <listBibl>
+            <bibl>
+                <title key="pmb31535">Der Tod Georgs</title>
+                <note type="relation-type">ist Lesung von</note>
+            </bibl>
+        </listBibl>
+        <listPerson>
+            <person role="hat mitwirkend">
+                <persName key="pmb10863">Beer-Hofmann, Richard</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb12740">Schwarzkopf, Gustav</persName>
+            </person>
+        </listPerson>
+        <listPlace>
+            <place>
+                <placeName role="veranstaltet in" key="pmb30">Salzburg</placeName>
+                <location>
+                    <geo>47,80067 13,04532</geo>
                 </location>
             </place>
         </listPlace>
@@ -66366,6 +66919,37 @@
                 </location>
             </place>
         </listPlace>
+    </event><event xml:id="pmb630801" when-iso="1898-10-30">
+        <eventName n="Private Lesung">Private Lesung von Der Abenteurer und die Sängerin, 30.10.1898</eventName>
+    <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630801/</idno>
+    <listBibl>
+    <bibl type="collections" n="24">manually created entity</bibl>
+</listBibl>
+        <listBibl>
+            <bibl>
+                <title key="pmb32512">Der Abenteurer und die Sängerin oder Die Geschenke des Lebens</title>
+                <note type="relation-type">ist Lesung von</note>
+            </bibl>
+        </listBibl>
+        <listPerson>
+            <person role="hat mitwirkend">
+                <persName key="pmb11740">Hofmannsthal, Hugo von</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb10863">Beer-Hofmann, Richard</persName>
+            </person>
+        </listPerson>
+        <listPlace>
+            <place>
+                <placeName role="veranstaltet in" key="pmb50">Wien</placeName>
+                <location>
+                    <geo>48,208333 16,373056</geo>
+                </location>
+            </place>
+        </listPlace>
     </event><event xml:id="pmb209039" when-iso="1898-11-05">
         <eventName n="Theateraufführung">Aufführung von Die gute Partie, 5.11.1898</eventName>
         <note type="listorg">
@@ -67203,6 +67787,9 @@
             <person role="hat mitwirkend">
                 <persName key="pmb12595">Römpler, Alexander</persName>
             </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12061">Lewinsky, Josef</persName>
+            </person>
         </listPerson>
         <listPlace>
             <place>
@@ -67673,9 +68260,9 @@
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
                 <location>
-                    <geo>48,217566 16,3957</geo>
+                    <geo>48,21766 16,3957</geo>
                 </location>
             </place>
         </listPlace>
@@ -69575,7 +70162,6 @@
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/35482/</idno>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296527/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb35482.html</idno>
-    <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb296527.html</idno>
     <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb35482.html</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
@@ -70331,8 +70917,10 @@
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209088/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209088.html</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/86063#pmb209088</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -70343,6 +70931,27 @@
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb10925">Biensfeldt, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2938">Elsinger, Marie</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634142">Martin, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634179">Müller, Agnes</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb21985">Nissen, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634491">Wilke-Kayßler, Luise</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -73292,7 +73901,7 @@
                 <persName key="pmb10883">Berger, Alfred von</persName>
             </person>
             <person role="hat teilnehmend">
-                <persName key="pmb11036">Burckhard, Max Eugen</persName>
+                <persName key="pmb11036">Burckhard, Max</persName>
             </person>
             <person role="hat teilnehmend">
                 <persName key="pmb12671">Schlenther, Paul</persName>
@@ -73545,8 +74154,10 @@
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209151/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209151.html</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79109#pmb209151</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -73557,6 +74168,27 @@
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12491">Reicher, Emanuel</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12504">Reinhardt, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12530">Rittner, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb93012">Borch, Marie von</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -73664,8 +74296,10 @@
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209154/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209154.html</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79059#pmb209154</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -73676,6 +74310,30 @@
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11195">Dumont, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb21985">Nissen, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12491">Reicher, Emanuel</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2193">Sauer, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb301516">Poellnitz, Luise</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb301181">Klingenfeld, Emma</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -76684,9 +77342,9 @@
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
                 <location>
-                    <geo>48,217566 16,3957</geo>
+                    <geo>48,21766 16,3957</geo>
                 </location>
             </place>
         </listPlace>
@@ -79619,7 +80277,7 @@
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+                <title key="pmb30937">Le nozze di Figaro KV 492</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -80685,7 +81343,7 @@
                 <persName key="pmb12740">Schwarzkopf, Gustav</persName>
             </person>
             <person role="hat teilnehmend">
-                <persName key="pmb11036">Burckhard, Max Eugen</persName>
+                <persName key="pmb11036">Burckhard, Max</persName>
             </person>
             <person role="hat teilnehmend">
                 <persName key="pmb2167">Salten, Felix</persName>
@@ -82594,9 +83252,9 @@
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb43280">Jantsch-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb1209">Lustspieltheater [Wien]</placeName>
                 <location>
-                    <geo>48,217566 16,3957</geo>
+                    <geo>48,21766 16,3957</geo>
                 </location>
             </place>
         </listPlace>
@@ -84418,7 +85076,7 @@
         <note type="listorg">
             <listOrg>
                 <org role="veranstaltet von">
-                    <orgName key="pmb45434">Neues Theater</orgName>
+                    <orgName key="pmb45434">Neues Theater [Berlin]</orgName>
                 </org>
             </listOrg>
         </note>
@@ -86085,7 +86743,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+                <title key="pmb30937">Le nozze di Figaro KV 492</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -86542,7 +87200,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         <note type="listorg">
             <listOrg>
                 <org role="veranstaltet von">
-                    <orgName key="pmb45434">Neues Theater</orgName>
+                    <orgName key="pmb45434">Neues Theater [Berlin]</orgName>
                 </org>
             </listOrg>
         </note>
@@ -87588,7 +88246,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
             <person role="hat teilnehmend">
-                <persName key="pmb11036">Burckhard, Max Eugen</persName>
+                <persName key="pmb11036">Burckhard, Max</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -88145,7 +88803,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
             <person role="hat teilnehmend">
-                <persName key="pmb11036">Burckhard, Max Eugen</persName>
+                <persName key="pmb11036">Burckhard, Max</persName>
             </person>
             <person role="hat mitwirkend">
                 <persName key="pmb15983">Erl, Dora</persName>
@@ -88305,7 +88963,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
                     <orgName key="pmb45430">Kleines Theater</orgName>
                 </org>
                 <org role="veranstaltet von">
-                    <orgName key="pmb45434">Neues Theater</orgName>
+                    <orgName key="pmb45434">Neues Theater [Berlin]</orgName>
                 </org>
             </listOrg>
         </note>
@@ -88359,7 +89017,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         <note type="listorg">
             <listOrg>
                 <org role="veranstaltet von">
-                    <orgName key="pmb45434">Neues Theater</orgName>
+                    <orgName key="pmb45434">Neues Theater [Berlin]</orgName>
                 </org>
                 <org role="veranstaltet von">
                     <orgName key="pmb45430">Kleines Theater</orgName>
@@ -88458,7 +89116,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
                     <orgName key="pmb45430">Kleines Theater</orgName>
                 </org>
                 <org role="veranstaltet von">
-                    <orgName key="pmb45434">Neues Theater</orgName>
+                    <orgName key="pmb45434">Neues Theater [Berlin]</orgName>
                 </org>
             </listOrg>
         </note>
@@ -88584,7 +89242,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
                     <orgName key="pmb45430">Kleines Theater</orgName>
                 </org>
                 <org role="veranstaltet von">
-                    <orgName key="pmb45434">Neues Theater</orgName>
+                    <orgName key="pmb45434">Neues Theater [Berlin]</orgName>
                 </org>
             </listOrg>
         </note>
@@ -93320,8 +93978,10 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209434/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209434.html</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79278#pmb209434</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -93332,6 +93992,57 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633775">Borowski, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb174253">Friedrich, Jens </persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633892">Fuchs, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb7565">Grunwald, Willy</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2556">Orloff, Ida</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb9198">Patry, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634212">Pauli, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634214">Pauly, Hedwig</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4704">Rickelt, Gustav</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2193">Sauer, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634414">Teuber, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4220">Ziener, Bruno</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12050">Lessing, Emil</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -93419,8 +94130,10 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209437/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209437.html</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79248#pmb209437</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -93431,6 +94144,45 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb6145">Bassermann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633892">Fuchs, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb7565">Grunwald, Willy</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634212">Pauli, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4704">Rickelt, Gustav</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2193">Sauer, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634503">Wolf, Elly</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634504">Wolf, Klara</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12050">Lessing, Emil</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -93480,7 +94232,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+                <title key="pmb30937">Le nozze di Figaro KV 492</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -96643,18 +97395,44 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209484/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209484.html</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79346#pmb209484</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen  |</title>
+                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb15519">Dumont, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb16006">Erol, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2601">Jarno, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb23918">Salten, Ottilie</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2303">Ritscher, Helene</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb13143">Wlach, Hermann</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2235">Vallentin, Richard</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -97554,6 +98332,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
     </event><event xml:id="pmb625294" when-iso="1907-10-19">
         <eventName n="Private Lesung">Private Lesung von Föhn, 19.10.1907</eventName>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/625294/</idno>
+    <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb625294.html</idno>
     <listBibl>
     <bibl type="collections" n="24">manually created entity</bibl>
 </listBibl>
@@ -100746,7 +101525,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
                 <persName key="pmb2618">Ganz, Hugo</persName>
             </person>
             <person role="hat teilnehmend">
-                <persName key="pmb11036">Burckhard, Max Eugen</persName>
+                <persName key="pmb11036">Burckhard, Max</persName>
             </person>
             <person role="hat teilnehmend">
                 <persName key="pmb11670">Herzka, Julius</persName>
@@ -103101,9 +103880,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -103118,8 +103897,10 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209564/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209564.html</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/77736#pmb209564</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -103131,12 +103912,42 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633710">Albrecht, Margarethe</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633845">Erben, Paula</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12491">Reicher, Emanuel</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2193">Sauer, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4535">Sussin, Mathilde</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634484">Wiesenfeld</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634498">Witzmann</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb157010">Lange, Wilhelm</persName>
+            </person>
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -103187,9 +103998,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -103237,12 +104048,14 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209566/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209566.html</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79403#pmb209566</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen  |</title>
+                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -103250,12 +104063,42 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4693">Herterich, Hilde</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634076">Kriete, Luise</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2556">Orloff, Ida</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4704">Rickelt, Gustav</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb10733">Stieler, Kurt</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4535">Sussin, Mathilde</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634482">Wichmann, Betty</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -103270,8 +104113,10 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209567/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209567.html</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/84727#pmb209567</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -103283,12 +104128,39 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4538">Crusius, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4431">Forest, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2865">Lehmann, Else</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12491">Reicher, Emanuel</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb10733">Stieler, Kurt</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634400">Stolle, Josefine</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4535">Sussin, Mathilde</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -103303,8 +104175,10 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209568/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209568.html</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/85185#pmb209568</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
@@ -103316,12 +104190,33 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb10844">Bassermann, Albert</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4538">Crusius, Lotte</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12192">Marr, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12977">Triesch, Irene</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb3963">Wüst, Ida</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb4220">Ziener, Bruno</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12050">Lessing, Emil</persName>
+            </person>
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -103789,7 +104684,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listBibl>
         <listPerson>
             <person role="hat teilnehmend">
-                <persName key="pmb11036">Burckhard, Max Eugen</persName>
+                <persName key="pmb11036">Burckhard, Max</persName>
             </person>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
@@ -106448,9 +107343,11 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb250365.html</idno>
     <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/66799ed5cd334071f717670f</idno>
     <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19100625&amp;seite=1</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94606#pmb250365</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
     <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
     <bibl type="collections" n="24">manually created entity</bibl>
 </listBibl>
         <listBibl>
@@ -106462,6 +107359,63 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb15874">Elmhorst, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb27684">Heller, Eduard</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb21626">Moser, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb21678">Muratori, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2556">Orloff, Ida</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb24335">Schmittlein, Ferdinande</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb104786">Seydelmann, Armin</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb25094">Sommer, Rudolf</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2256">Strassni, Fritz</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb13180">Zeska, Carl von</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb178885">Wiesner, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb148845">Wittels, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb93012">Borch, Marie von</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -106664,7 +107618,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen  |</title>
+                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -107825,7 +108779,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
                 <persName key="pmb20373">Lewinsky, Olga</persName>
             </person>
             <person role="hat teilnehmend">
-                <persName key="pmb11036">Burckhard, Max Eugen</persName>
+                <persName key="pmb11036">Burckhard, Max</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -111453,9 +112407,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -112625,12 +113579,14 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209638/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209638.html</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/82820#pmb209638</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
+    <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen  |</title>
+                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -112640,6 +113596,24 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             </person>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb633714">Altherr, Ottilie</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634092">König, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb21422">Michalek, Lisa</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb9803">Schwanneke, Viktor</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634537">von Jakobi, Bernhard</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb634509">Wolters, Winni</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -112932,9 +113906,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -112966,9 +113940,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -113358,9 +114332,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -113391,9 +114365,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -113463,9 +114437,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -115875,9 +116849,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -115928,9 +116902,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -116323,7 +117297,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
                 <persName key="pmb14953">Glümer, Marie</persName>
             </person>
             <person role="hat mitwirkend">
-                <persName key="pmb15531">Duniecki, Arthur Stanislaus</persName>
+                <persName key="pmb15531">Duniecki, Arthur Stanislaus von</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -121971,7 +122945,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+                <title key="pmb30937">Le nozze di Figaro KV 492</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -123065,7 +124039,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen  |</title>
+                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -126051,9 +127025,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb185928">Johann-Strauß-Theater</placeName>
+                <placeName role="veranstaltet in" key="pmb298">Johann Strauß-Theater</placeName>
                 <location>
-                    <geo>48,1954 16,3685</geo>
+                    <geo>48,195462648962 16,368888859417</geo>
                 </location>
             </place>
         </listPlace>
@@ -127532,7 +128506,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen  |</title>
+                <title key="pmb31157">Baumeister Solness. Schauspiel in drei Aufzügen</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -134328,7 +135302,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+                <title key="pmb30937">Le nozze di Figaro KV 492</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -148134,7 +149108,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb30937">Le nozze di Figaro [KV 492]</title>
+                <title key="pmb30937">Le nozze di Figaro KV 492</title>
                 <note type="relation-type">ist Generalprobe von</note>
             </bibl>
         </listBibl>
@@ -148145,7 +149119,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle</placeName>
+                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle [Hofburg]</placeName>
                 <location>
                     <geo>48,206783 16,366551</geo>
                 </location>
@@ -149272,7 +150246,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle</placeName>
+                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle [Hofburg]</placeName>
                 <location>
                     <geo>48,206783 16,366551</geo>
                 </location>
@@ -150589,7 +151563,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle</placeName>
+                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle [Hofburg]</placeName>
                 <location>
                     <geo>48,206783 16,366551</geo>
                 </location>
@@ -150622,7 +151596,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle</placeName>
+                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle [Hofburg]</placeName>
                 <location>
                     <geo>48,206783 16,366551</geo>
                 </location>
@@ -150755,7 +151729,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle</placeName>
+                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle [Hofburg]</placeName>
                 <location>
                     <geo>48,206783 16,366551</geo>
                 </location>
@@ -151067,7 +152041,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle</placeName>
+                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle [Hofburg]</placeName>
                 <location>
                     <geo>48,206783 16,366551</geo>
                 </location>
@@ -152869,7 +153843,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle</placeName>
+                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle [Hofburg]</placeName>
                 <location>
                     <geo>48,206783 16,366551</geo>
                 </location>
@@ -156985,7 +157959,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle</placeName>
+                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle [Hofburg]</placeName>
                 <location>
                     <geo>48,206783 16,366551</geo>
                 </location>
@@ -164792,7 +165766,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle</placeName>
+                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle [Hofburg]</placeName>
                 <location>
                     <geo>48,206783 16,366551</geo>
                 </location>
@@ -168084,7 +169058,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </listPerson>
         <listPlace>
             <place>
-                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle</placeName>
+                <placeName role="veranstaltet in" key="pmb48198">Redoutensäle [Hofburg]</placeName>
                 <location>
                     <geo>48,206783 16,366551</geo>
                 </location>
