@@ -41,7 +41,7 @@
     <revisionDesc>
       
           
-      <change when-iso="2026-12-14">serialized</change>
+      <change when-iso="2026-12-18">serialized</change>
       
        
     </revisionDesc>
@@ -60,16 +60,88 @@
       
            
       <listPerson>
+        <person xml:id="pmb649222">
+          
+  
+          <persName>
+            
+      
+            <forename>Ida</forename>
+            
+      
+            <surname>Jacob</surname>
+            
+  
+          </persName>
+          
+  
+          <persName type="person_namensvariante_nachname">Anders</persName>
+          
+  
+          <birth>
+            
+    
+            <date notBefore-iso="1871-01-01" when-iso="1871-01-01" notAfter-iso="1871-12-31">1871</date>
+            
+      
+            <settlement key="168">
+              
+        
+              <placeName type="pref">Berlin</placeName>
+              
+        
+              <location>
+                <geo>52,52437 13,41053</geo>
+              </location>
+              
+      
+            </settlement>
+            
+  
+          </birth>
+            
+  
+          <sex value="female"/>
+          
+  
+          <occupation key="90">Schriftsteller/Schriftstellerin</occupation>
+          
+  
+          <occupation key="99">Journalist/Journalistin</occupation>
+          
+  
+          <occupation key="116">Übersetzer/Übersetzerin</occupation>
+          
+  
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/649222/</idno>
+          
+  
+          <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q95207916</idno>
+          
+  
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/117032085</idno>
+          
+
+          <listBibl>
+            
+    
+            <bibl type="collections" n="24">manually created entity</bibl>
+            
+
+          </listBibl>
+          
+
+        </person>
         <person xml:id="pmb634537">
           
   
           <persName>
             
       
-            <forename>Bernhard</forename>
+            <forename>Bernhard von</forename>
             
       
-            <surname>von Jakobi</surname>
+            <surname>Jakobi</surname>
             
   
           </persName>
@@ -85,6 +157,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/454290</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634537.html</idno>
           
 
           <listEvent>
@@ -149,6 +224,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/441706</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634535.html</idno>
           
 
           <listEvent>
@@ -556,6 +634,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/442746</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634510.html</idno>
+          
 
           <listEvent>
             
@@ -638,6 +719,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/454291</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634509.html</idno>
+          
 
           <listEvent>
             
@@ -701,6 +785,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/443588</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634504.html</idno>
           
 
           <listEvent>
@@ -802,6 +889,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/443586</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634503.html</idno>
+          
 
           <listEvent>
             
@@ -899,6 +989,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/463153</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634498.html</idno>
+          
 
           <listEvent>
             
@@ -980,6 +1073,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/467580</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634491.html</idno>
           
 
           <listEvent>
@@ -1080,6 +1176,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440975</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634487.html</idno>
           
 
           <listEvent>
@@ -1208,6 +1307,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/463151</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634484.html</idno>
+          
 
           <listEvent>
             
@@ -1290,6 +1392,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/444055</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634482.html</idno>
+          
 
           <listEvent>
             
@@ -1353,6 +1458,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/442445</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634477.html</idno>
           
 
           <listEvent>
@@ -1418,6 +1526,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/500719</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634455.html</idno>
+          
 
           <listEvent>
             
@@ -1481,6 +1592,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/443595</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634414.html</idno>
           
 
           <listEvent>
@@ -1581,6 +1695,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/433472</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634400.html</idno>
           
 
           <listEvent>
@@ -1718,6 +1835,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/442439</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634349.html</idno>
+          
 
           <listEvent>
             
@@ -1782,6 +1902,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/442446</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634340.html</idno>
+          
 
           <listEvent>
             
@@ -1845,6 +1968,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440958</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634297.html</idno>
           
 
           <listEvent>
@@ -2011,6 +2137,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440589</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634276.html</idno>
           
 
           <listEvent>
@@ -2211,6 +2340,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/442704</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634221.html</idno>
+          
 
           <listEvent>
             
@@ -2310,6 +2442,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440846</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634219.html</idno>
           
 
           <listEvent>
@@ -2807,6 +2942,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/432222</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634214.html</idno>
+          
 
           <listEvent>
             
@@ -2943,6 +3081,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/443593</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634212.html</idno>
+          
 
           <listEvent>
             
@@ -3064,6 +3205,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440978</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634182.html</idno>
+          
 
           <listEvent>
             
@@ -3140,6 +3284,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/431785</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634179.html</idno>
+          
 
           <listEvent>
             
@@ -3203,6 +3350,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/467612</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634142.html</idno>
           
 
           <listEvent>
@@ -3268,6 +3418,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/500737</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634104.html</idno>
+          
 
           <listEvent>
             
@@ -3331,6 +3484,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/430765</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634092.html</idno>
           
 
           <listEvent>
@@ -3396,6 +3552,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/443622</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634076.html</idno>
+          
 
           <listEvent>
             
@@ -3460,6 +3619,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/442441</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634070.html</idno>
+          
 
           <listEvent>
             
@@ -3523,6 +3685,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/439442</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb634069.html</idno>
           
 
           <listEvent>
@@ -4008,6 +4173,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440960</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633958.html</idno>
+          
 
           <listEvent>
             
@@ -4102,6 +4270,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/441727</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633942.html</idno>
+          
 
           <listEvent>
             
@@ -4165,6 +4336,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440843</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633893.html</idno>
           
 
           <listEvent>
@@ -4554,6 +4728,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/436957</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633892.html</idno>
+          
 
           <listEvent>
             
@@ -4710,6 +4887,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440977</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633891.html</idno>
           
 
           <listEvent>
@@ -4958,6 +5138,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/500722</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633848.html</idno>
+          
 
           <listEvent>
             
@@ -5021,6 +5204,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/463160</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633845.html</idno>
           
 
           <listEvent>
@@ -5103,6 +5289,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/442639</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633840.html</idno>
           
 
           <listEvent>
@@ -5198,6 +5387,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/500736</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633802.html</idno>
+          
 
           <listEvent>
             
@@ -5261,6 +5453,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/441707</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633780.html</idno>
           
 
           <listEvent>
@@ -5749,6 +5944,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/443596</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633775.html</idno>
+          
 
           <listEvent>
             
@@ -5848,6 +6046,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440829</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633741.html</idno>
           
 
           <listEvent>
@@ -6237,6 +6438,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440972</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633721.html</idno>
+          
 
           <listEvent>
             
@@ -6403,6 +6607,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/454287</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633714.html</idno>
+          
 
           <listEvent>
             
@@ -6466,6 +6673,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/436958</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb633710.html</idno>
           
 
           <listEvent>
@@ -7916,6 +8126,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440837</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb308679.html</idno>
+          
 
           <listEvent>
             
@@ -8307,6 +8520,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440976</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb307964.html</idno>
+          
 
           <listEvent>
             
@@ -8523,6 +8739,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440847</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb307961.html</idno>
           
 
           <listEvent>
@@ -8938,6 +9157,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440839</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb307905.html</idno>
           
 
           <listEvent>
@@ -9392,6 +9614,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440845</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb307537.html</idno>
           
 
           <listEvent>
@@ -10231,6 +10456,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/442242</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb301516.html</idno>
+          
 
           <listEvent>
             
@@ -10433,6 +10661,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/439422</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb301181.html</idno>
           
 
           <listEvent>
@@ -10779,6 +11010,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/441709</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb299896.html</idno>
           
 
           <listEvent>
@@ -19011,14 +19245,14 @@
             <date when-iso="1817-09-03">1817-09-03</date>
             
       
-            <settlement key="43823">
+            <settlement key="4870">
               
         
               <placeName type="pref">Bordeaux</placeName>
               
         
               <location>
-                <geo>44,84044 0,5805</geo>
+                <geo>44,84044 -0,5805</geo>
               </location>
               
       
@@ -27675,6 +27909,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440830</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb179262.html</idno>
+          
 
           <listEvent>
             
@@ -28200,6 +28437,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440849</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb178885.html</idno>
           
 
           <listEvent>
@@ -29537,6 +29777,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440979</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb178468.html</idno>
+          
 
           <listEvent>
             
@@ -30159,6 +30402,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440835</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb176897.html</idno>
           
 
           <listEvent>
@@ -31237,6 +31483,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/443597</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb174253.html</idno>
+          
 
           <listEvent>
             
@@ -31738,6 +31987,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440841</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb170704.html</idno>
           
 
           <listEvent>
@@ -33844,6 +34096,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/430996</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb157010.html</idno>
           
 
           <listEvent>
@@ -37262,6 +37517,352 @@
           
 
         </person>
+        <person xml:id="pmb154230">
+          
+  
+          <persName>
+            
+      
+            <forename>Antonie</forename>
+            
+      
+            <surname>Schulz</surname>
+            
+  
+          </persName>
+          
+  
+          <persName type="legacy-name-merge">Schulz, Antonie</persName>
+          
+  
+          <death>
+            
+    
+            <date when-iso="1920-01-01" notAfter-iso="1920-12-31">1920</date>
+            
+  
+          </death>
+          
+  
+          <sex value="female"/>
+          
+  
+          <occupation key="105">Schauspieler/Schauspielerin</occupation>
+          
+  
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/154230/</idno>
+          
+  
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/308663/</idno>
+          
+  
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb154230.html</idno>
+          
+  
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/1140534181</idno>
+          
+  
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/person/6504166ba47588ad6024af99</idno>
+          
+  
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/433043</idno>
+          
+
+          <listEvent>
+            
+    
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="467346" when-iso="1906-09-27">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von Ein Puppenheim (= Nora), 27.9.1906</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/467346/</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b11d3ced60fbe1ea243</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19060927&amp;seite=1#burgtheater-ein-puppenheim-nora</idno>
+              
+        
+              <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/77295#pmb467346</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="468948" when-iso="1908-03-23">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von Ein Puppenheim (= Nora), 23.3.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/468948/</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/6677fa1fcd334071f7f53fd4</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19080323&amp;seite=1#burgtheater-ein-puppenheim-nora</idno>
+              
+        
+              <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94866#pmb468948</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="470289" when-iso="1909-09-12">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von Die Stützen der Gesellschaft, 12.9.1909</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/470289/</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/66795a7ecd334071f7112827</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19090912&amp;seite=1#burgtheater-die-stuetzen-der-gesellschaft</idno>
+              
+        
+              <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94853#pmb470289</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="471273" when-iso="1910-09-17">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von Die Stützen der Gesellschaft, 17.9.1910</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/471273/</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/6679d06fcd334071f71b9bd0</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19100917&amp;seite=1#burgtheater-die-stuetzen-der-gesellschaft</idno>
+              
+        
+              <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94854#pmb471273</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="473200" when-iso="1912-09-07">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von Die Stützen der Gesellschaft, 7.9.1912</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/473200/</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/667ab21dcd334071f72ded1e</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19120907&amp;seite=1#burgtheater-die-stuetzen-der-gesellschaft</idno>
+              
+        
+              <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94855#pmb473200</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="474085" when-iso="1913-06-28">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von Ein Puppenheim (= Nora), 28.6.1913</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/474085/</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/667bb4bfcd334071f742dd55</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19130628&amp;seite=1#burgtheater-ein-puppenheim-nora</idno>
+              
+        
+              <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94867#pmb474085</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="474694" when-iso="1914-03-02">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von Ein Puppenheim (= Nora), 2.3.1914</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/474694/</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/667c0f08cd334071f74b2272</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19140302&amp;seite=1#burgtheater-ein-puppenheim-nora</idno>
+              
+        
+              <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/77295#pmb474694</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="475585" when-iso="1915-09-14">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von Die Stützen der Gesellschaft, 14.9.1915</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/475585/</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/667d2ba7cd334071f76219e6</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19150914&amp;seite=1#burgtheater-die-stuetzen-der-gesellschaft</idno>
+              
+        
+              <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94856#pmb475585</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="476650" when-iso="1916-11-09">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von Die Stützen der Gesellschaft, 9.11.1916</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/476650/</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/667d73cccd334071f768e7e4</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19161109&amp;seite=1#burgtheater-die-stuetzen-der-gesellschaft</idno>
+              
+        
+              <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94858#pmb476650</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="487303" when-iso="1925-04-25">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von Peer Gynt, 25.4.1925</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/487303/</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b99d3ced60fbe2095a8</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19250425&amp;seite=1#burgtheater-peer-gynt</idno>
+              
+        
+              <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79850#pmb487303</idno>
+              
+    
+            </event>
+            
+
+          </listEvent>
+          
+
+          <listBibl>
+            
+    
+            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            
+    
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+            
+    
+            <bibl type="collections" n="24">manually created entity</bibl>
+            
+    
+            <bibl type="collections" n="13">No WikiData-ID found</bibl>
+            
+
+          </listBibl>
+          
+
+        </person>
         <person xml:id="pmb154208">
           
   
@@ -37572,6 +38173,153 @@
           
 
         </person>
+        <person xml:id="pmb154088">
+          
+  
+          <persName>
+            
+      
+            <forename>Otto</forename>
+            
+      
+            <surname>Wanka</surname>
+            
+  
+          </persName>
+          
+  
+          <persName type="legacy-name-merge">Wanka, Otto</persName>
+          
+  
+          <persName type="legacy-name-merge">Wanka, Otto</persName>
+          
+  
+          <persName type="legacy-name-merge">Wanka, Otto</persName>
+          
+  
+          <persName type="legacy-name-merge">Wanka, Otto</persName>
+          
+  
+          <persName type="legacy-name-merge">Wanka, Otto</persName>
+          
+  
+          <birth>
+            
+    
+            <date when-iso="1879-01-10">1879-01-10</date>
+            
+      
+            <settlement key="652">
+              
+        
+              <placeName type="pref">Prag</placeName>
+              
+        
+              <location>
+                <geo>50,08333 14,46667</geo>
+              </location>
+              
+      
+            </settlement>
+            
+  
+          </birth>
+            
+  
+          <sex value="male"/>
+          
+  
+          <occupation key="105">Schauspieler/Schauspielerin</occupation>
+          
+  
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/154088/</idno>
+          
+  
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/154090/</idno>
+          
+  
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/154094/</idno>
+          
+  
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/154100/</idno>
+          
+  
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/178104/</idno>
+          
+  
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/308875/</idno>
+          
+  
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb154088.html</idno>
+          
+  
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb154090.html</idno>
+          
+  
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb154094.html</idno>
+          
+  
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb154100.html</idno>
+          
+  
+          <idno type="URL" subtype="fackel">https://fackel.oeaw.ac.at/?p=fackelp55254</idno>
+          
+  
+          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/117137693</idno>
+          
+  
+          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/person/6504166ba47588ad6024b175</idno>
+          
+
+          <listEvent>
+            
+    
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+              
+    
+            </event>
+            
+
+          </listEvent>
+          
+
+          <listBibl>
+            
+    
+            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
+            
+    
+            <bibl type="collections" n="13">No WikiData-ID found</bibl>
+            
+
+          </listBibl>
+          
+
+        </person>
         <person xml:id="pmb154015">
           
   
@@ -37587,7 +38335,7 @@
           </persName>
           
   
-          <sex value="not-set"/>
+          <sex value="female"/>
           
   
           <occupation key="105">Schauspieler/Schauspielerin</occupation>
@@ -37603,6 +38351,24 @@
           
 
           <listEvent>
+            
+    
+            <event n="Theateraufführung" key="209532" when-iso="1908-11-25">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von 2 × 2 = 5, 25.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209532/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209532.html</idno>
+              
+    
+            </event>
             
     
             <event n="Theaterpremiere" key="209635" when-iso="1912-03-16">
@@ -37624,6 +38390,97 @@
             
 
           </listEvent>
+          
+
+          <listBibl>
+            
+    
+            <bibl type="collections" n="24">manually created entity</bibl>
+            
+
+          </listBibl>
+          
+
+        </person>
+        <person xml:id="pmb154011">
+          
+  
+          <persName>
+            
+      
+            <forename>Ernestine</forename>
+            
+      
+            <surname>Nemé</surname>
+            
+  
+          </persName>
+          
+  
+          <sex value="not-set"/>
+          
+  
+          <occupation key="105">Schauspieler/Schauspielerin</occupation>
+          
+  
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/154011/</idno>
+          
+  
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb154011.html</idno>
+          
+  
+          <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/497119</idno>
+          
+
+          <listEvent>
+            
+    
+            <event n="Theaterpremiere" key="639023" when-iso="1904-03-20">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Premiere von Wenn wir Toten erwachen, 20.3.1904</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/639023/</idno>
+              
+        
+              <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/93749#1904-03-20</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="209532" when-iso="1908-11-25">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von 2 × 2 = 5, 25.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209532/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209532.html</idno>
+              
+    
+            </event>
+            
+
+          </listEvent>
+          
+
+          <listBibl>
+            
+    
+            <bibl type="collections" n="124">IbsenStage – The Ibsen Performance Database</bibl>
+            
+
+          </listBibl>
           
 
         </person>
@@ -38823,6 +39680,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/434271</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb148845.html</idno>
           
 
           <listEvent>
@@ -90791,6 +91651,24 @@
             </event>
             
     
+            <event n="Theateraufführung" key="209532" when-iso="1908-11-25">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von 2 × 2 = 5, 25.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209532/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209532.html</idno>
+              
+    
+            </event>
+            
+    
             <event n="Theaterpremiere" key="641535" when-iso="1928-03-19">
               
         
@@ -129325,10 +130203,10 @@
             <date when-iso="1905-12-16">1905-12-16</date>
             
       
-            <settlement key="115225">
+            <settlement key="48493">
               
         
-              <placeName type="pref">Louisville (Kentucky)</placeName>
+              <placeName type="pref">Louisville</placeName>
               
         
               <location>
@@ -134421,14 +135299,14 @@
             <date when-iso="1873-03-03">1873-03-03</date>
             
       
-            <settlement key="104000">
+            <settlement key="46958">
               
         
-              <placeName type="pref">Stolp</placeName>
+              <placeName type="pref">Słupsk</placeName>
               
         
               <location>
-                <geo>54,46405 17,028719</geo>
+                <geo>54,46405 17,02872</geo>
               </location>
               
       
@@ -142513,6 +143391,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440967</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb119252.html</idno>
+          
 
           <listEvent>
             
@@ -149625,6 +150506,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/442440</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb117633.html</idno>
+          
 
           <listEvent>
             
@@ -151071,6 +151955,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440842</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb116978.html</idno>
           
 
           <listEvent>
@@ -156264,6 +157151,20 @@
     
             <date when-iso="1946-05-08">1946-05-08</date>
             
+      
+            <settlement key="593">
+              
+        
+              <placeName type="pref">Wilmersdorf</placeName>
+              
+        
+              <location>
+                <geo>52,48333 13,31667</geo>
+              </location>
+              
+      
+            </settlement>
+            
   
           </death>
           
@@ -156295,7 +157196,16 @@
           <idno type="URL" subtype="schnitzler-kino">https://schnitzler-kino.acdh.oeaw.ac.at/pmb114872.html</idno>
           
   
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb114872.html</idno>
+          
+  
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb114872.html</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb16019.html</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb16019.html</idno>
           
 
           <listBibl>
@@ -157758,9 +158668,6 @@
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb114272.html</idno>
           
   
-          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb156901.html</idno>
-          
-  
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440989</idno>
           
 
@@ -158590,10 +159497,27 @@
           </persName>
           
   
+          <persName type="legacy-name-merge">Kracher, Ferdinand</persName>
+          
+  
           <birth>
             
     
             <date when-iso="1846-10-13">1846-10-13</date>
+            
+      
+            <settlement key="50">
+              
+        
+              <placeName type="pref">Wien</placeName>
+              
+        
+              <location>
+                <geo>48,208333 16,373056</geo>
+              </location>
+              
+      
+            </settlement>
             
   
           </birth>
@@ -158602,7 +159526,21 @@
           <death>
             
     
-            <date when-iso="1916-01-01" notAfter-iso="1916-12-31">1916</date>
+            <date when-iso="1916-04-10">1916-04-10</date>
+            
+      
+            <settlement key="50">
+              
+        
+              <placeName type="pref">Wien</placeName>
+              
+        
+              <location>
+                <geo>48,208333 16,373056</geo>
+              </location>
+              
+      
+            </settlement>
             
   
           </death>
@@ -158620,6 +159558,9 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/113851/</idno>
           
   
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/154240/</idno>
+          
+  
           <idno type="URL" subtype="gnd">https://d-nb.info/gnd/116354593</idno>
           
   
@@ -158633,6 +159574,9 @@
           
   
           <idno type="URL" subtype="oebl">https://doi.org/10.1553/0x00282407</idno>
+          
+  
+          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb154240.html</idno>
           
   
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb113851.html</idno>
@@ -159437,6 +160381,36 @@
               
         
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/94602#pmb460866</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
               
     
             </event>
@@ -163752,6 +164726,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/442219</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb104786.html</idno>
           
 
           <listEvent>
@@ -173423,6 +174400,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/441359</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb65077.html</idno>
+          
 
           <listEvent>
             
@@ -174446,6 +175426,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/439409</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb64898.html</idno>
+          
 
           <listEvent>
             
@@ -175296,6 +176279,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/428034</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb63404.html</idno>
           
 
           <listEvent>
@@ -183158,6 +184144,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440959</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb29160.html</idno>
           
 
           <listEvent>
@@ -203745,6 +204734,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440836</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb27829.html</idno>
+          
 
           <listEvent>
             
@@ -204650,6 +205642,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/442217</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb27684.html</idno>
           
 
           <listEvent>
@@ -216006,6 +217001,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/442221</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb26651.html</idno>
+          
 
           <listEvent>
             
@@ -220473,7 +221471,7 @@
             <settlement key="61125">
               
         
-              <placeName type="pref">Eger</placeName>
+              <placeName type="pref">Cheb</placeName>
               
         
               <location>
@@ -234734,6 +235732,11 @@
               
         
               <placeName type="pref">Bordeaux</placeName>
+              
+        
+              <location>
+                <geo>44,84044 -0,5805</geo>
+              </location>
               
       
             </settlement>
@@ -254556,15 +255559,6 @@
       
             </settlement>
             
-      
-            <settlement key="117125">
-              
-        
-              <placeName type="pref">Vodňany</placeName>
-              
-      
-            </settlement>
-            
   
           </birth>
             
@@ -255216,6 +256210,11 @@
               
         
               <placeName type="pref">Bordeaux</placeName>
+              
+        
+              <location>
+                <geo>44,84044 -0,5805</geo>
+              </location>
               
       
             </settlement>
@@ -258487,15 +259486,6 @@
       
             </settlement>
             
-      
-            <settlement key="112627">
-              
-        
-              <placeName type="pref">Lincolnshire</placeName>
-              
-      
-            </settlement>
-            
   
           </birth>
             
@@ -259072,20 +260062,6 @@
         
               <location>
                 <geo>45,25167 19,83694</geo>
-              </location>
-              
-      
-            </settlement>
-            
-      
-            <settlement key="96832">
-              
-        
-              <placeName type="pref">Novi Sad</placeName>
-              
-        
-              <location>
-                <geo>45,251669 19,836939</geo>
               </location>
               
       
@@ -267123,6 +268099,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/444029</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb21678.html</idno>
+          
 
           <listEvent>
             
@@ -267477,20 +268456,6 @@
             
     
             <date when-iso="1841-02-27">1841-02-27</date>
-            
-      
-            <settlement key="58937">
-              
-        
-              <placeName type="pref">Bergerac</placeName>
-              
-        
-              <location>
-                <geo>44,85157 0,48171</geo>
-              </location>
-              
-      
-            </settlement>
             
       
             <settlement key="34154">
@@ -268199,6 +269164,24 @@
               
         
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb184159.html</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="209966" when-iso="1918-11-22">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Neueinstudierung von Anatol, 22.11.1918</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209966/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209966.html</idno>
               
     
             </event>
@@ -270979,6 +271962,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/454288</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb21422.html</idno>
+          
 
           <listEvent>
             
@@ -271992,6 +272978,11 @@
               
         
               <placeName type="pref">Bordeaux</placeName>
+              
+        
+              <location>
+                <geo>44,84044 -0,5805</geo>
+              </location>
               
       
             </settlement>
@@ -284544,20 +285535,6 @@
       
             </settlement>
             
-      
-            <settlement key="58005">
-              
-        
-              <placeName type="pref">Minsk</placeName>
-              
-        
-              <location>
-                <geo>53,899999 27,566669</geo>
-              </location>
-              
-      
-            </settlement>
-            
   
           </birth>
             
@@ -291414,20 +292391,6 @@
       
             </settlement>
             
-      
-            <settlement key="114703">
-              
-        
-              <placeName type="pref">Sosnowitz</placeName>
-              
-        
-              <location>
-                <geo>50,286819 19,10385</geo>
-              </location>
-              
-      
-            </settlement>
-            
   
           </birth>
             
@@ -291553,20 +292516,6 @@
             
     
             <date when-iso="1888-12-24">1888-12-24</date>
-            
-      
-            <settlement key="43471">
-              
-        
-              <placeName type="pref">Budapest</placeName>
-              
-        
-              <location>
-                <geo>47,49835 19,04045</geo>
-              </location>
-              
-      
-            </settlement>
             
       
             <settlement key="43471">
@@ -297047,20 +297996,6 @@
       
             </settlement>
             
-      
-            <settlement key="117350">
-              
-        
-              <placeName type="pref">Reutlingen</placeName>
-              
-        
-              <location>
-                <geo>48,491439 9,204269</geo>
-              </location>
-              
-      
-            </settlement>
-            
   
           </birth>
             
@@ -302135,6 +303070,24 @@
           
 
           <listEvent>
+            
+    
+            <event n="Theateraufführung" key="209532" when-iso="1908-11-25">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von 2 × 2 = 5, 25.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209532/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209532.html</idno>
+              
+    
+            </event>
             
     
             <event n="Theaterpremiere" key="35185" when-iso="1909-12-11">
@@ -309463,6 +310416,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440827</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb17984.html</idno>
+          
 
           <listEvent>
             
@@ -310393,6 +311349,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440825</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb17889.html</idno>
           
 
           <listEvent>
@@ -311625,6 +312584,24 @@
           
 
           <listEvent>
+            
+    
+            <event n="Theateraufführung" key="209532" when-iso="1908-11-25">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von 2 × 2 = 5, 25.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209532/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209532.html</idno>
+              
+    
+            </event>
             
     
             <event n="Arrangierprobe" key="247891" when-iso="1908-12-28">
@@ -313886,20 +314863,6 @@
       
             </settlement>
             
-      
-            <settlement key="148634">
-              
-        
-              <placeName type="pref">2. arrondissement [Paris]</placeName>
-              
-        
-              <location>
-                <geo>48,86688 2,34047</geo>
-              </location>
-              
-      
-            </settlement>
-            
   
           </birth>
             
@@ -313918,20 +314881,6 @@
         
               <location>
                 <geo>48,85341 2,3488</geo>
-              </location>
-              
-      
-            </settlement>
-            
-      
-            <settlement key="151431">
-              
-        
-              <placeName type="pref">14. arrondissement [Paris]</placeName>
-              
-        
-              <location>
-                <geo>48,833022222222 2,3268888888889</geo>
               </location>
               
       
@@ -315632,14 +316581,14 @@
             </settlement>
             
       
-            <settlement key="96318">
+            <settlement key="64480">
               
         
-              <placeName type="pref">Görz</placeName>
+              <placeName type="pref">Gorizia</placeName>
               
         
               <location>
-                <geo>45,940879 13,62167</geo>
+                <geo>45,94088 13,62167</geo>
               </location>
               
       
@@ -317963,6 +318912,24 @@
               
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/143219/</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="209532" when-iso="1908-11-25">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von 2 × 2 = 5, 25.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209532/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209532.html</idno>
               
     
             </event>
@@ -324318,6 +325285,36 @@
             </event>
             
     
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+              
+    
+            </event>
+            
+    
             <event n="Theateraufführung" key="467346" when-iso="1906-09-27">
               
         
@@ -329204,133 +330201,6 @@
           
 
         </person>
-        <person xml:id="pmb16019">
-          
-  
-          <persName>
-            
-      
-            <forename>Karl</forename>
-            
-      
-            <surname>Ettlinger</surname>
-            
-  
-          </persName>
-          
-  
-          <birth>
-            
-    
-            <date when-iso="1879-10-10">1879-10-10</date>
-            
-      
-            <settlement key="50">
-              
-        
-              <placeName type="pref">Wien</placeName>
-              
-        
-              <location>
-                <geo>48,208333 16,373056</geo>
-              </location>
-              
-      
-            </settlement>
-            
-      
-            <settlement key="146">
-              
-        
-              <placeName type="pref">Frankfurt am Main</placeName>
-              
-        
-              <location>
-                <geo>50,11552 8,68417</geo>
-              </location>
-              
-      
-            </settlement>
-            
-  
-          </birth>
-            
-  
-          <death>
-            
-    
-            <date when-iso="1946-05-08">1946-05-08</date>
-            
-      
-            <settlement key="168">
-              
-        
-              <placeName type="pref">Berlin</placeName>
-              
-        
-              <location>
-                <geo>52,52437 13,41053</geo>
-              </location>
-              
-      
-            </settlement>
-            
-  
-          </death>
-          
-  
-          <sex value="male"/>
-          
-  
-          <occupation key="90">Schriftsteller/Schriftstellerin</occupation>
-          
-  
-          <occupation key="104">Regisseur/Regisseurin</occupation>
-          
-  
-          <occupation key="105">Schauspieler/Schauspielerin</occupation>
-          
-  
-          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/16019/</idno>
-          
-  
-          <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q1526862</idno>
-          
-  
-          <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Karl_Ettlinger</idno>
-          
-  
-          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb16019.html</idno>
-          
-  
-          <idno type="URL" subtype="brenner">https://brenner.oeaw.ac.at/?p=brennerp2894</idno>
-          
-  
-          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb16019.html</idno>
-          
-  
-          <idno type="URL" subtype="wedekind-korrespondenz">https://briefedition.wedekind.h-da.de/view/person/single.xhtml?id=10837252</idno>
-          
-  
-          <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb16019.html</idno>
-          
-  
-          <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb16019.html</idno>
-          
-
-          <listBibl>
-            
-    
-            <bibl type="collections" n="35">Der Brenner</bibl>
-            
-    
-            <bibl type="collections" n="82">Frank Wedekinds Korrespondenz</bibl>
-            
-
-          </listBibl>
-          
-
-        </person>
         <person xml:id="pmb16017">
           
   
@@ -329488,6 +330358,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/443797</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb16006.html</idno>
           
 
           <listEvent>
@@ -332911,34 +333784,6 @@
       
             </settlement>
             
-      
-            <settlement key="99153">
-              
-        
-              <placeName type="pref">Deutschkreutz</placeName>
-              
-        
-              <location>
-                <geo>47,6 16,63333</geo>
-              </location>
-              
-      
-            </settlement>
-            
-      
-            <settlement key="43567">
-              
-        
-              <placeName type="pref">Sopron</placeName>
-              
-        
-              <location>
-                <geo>47,68501 16,59049</geo>
-              </location>
-              
-      
-            </settlement>
-            
   
           </birth>
             
@@ -333116,20 +333961,6 @@
         
               <location>
                 <geo>47,71622 -0,0609</geo>
-              </location>
-              
-      
-            </settlement>
-            
-      
-            <settlement key="152105">
-              
-        
-              <placeName type="pref">La Flèche</placeName>
-              
-        
-              <location>
-                <geo>47,699722222222 -0,076111111111111</geo>
               </location>
               
       
@@ -335574,20 +336405,6 @@
       
             </settlement>
             
-      
-            <settlement key="94081">
-              
-        
-              <placeName type="pref">Neumarkt i.d. OPf.</placeName>
-              
-        
-              <location>
-                <geo>49,280277 11,462777</geo>
-              </location>
-              
-      
-            </settlement>
-            
   
           </birth>
             
@@ -337610,20 +338427,6 @@
       
             </settlement>
             
-      
-            <settlement key="148818">
-              
-        
-              <placeName type="pref">Ancien 6. arrondissement [Paris]</placeName>
-              
-        
-              <location>
-                <geo>48,865778 2,36375</geo>
-              </location>
-              
-      
-            </settlement>
-            
   
           </birth>
             
@@ -337632,34 +338435,6 @@
             
     
             <date when-iso="1899-01-25">1899-01-25</date>
-            
-      
-            <settlement key="182">
-              
-        
-              <placeName type="pref">Paris</placeName>
-              
-        
-              <location>
-                <geo>48,85341 2,3488</geo>
-              </location>
-              
-      
-            </settlement>
-            
-      
-            <settlement key="148820">
-              
-        
-              <placeName type="pref">avenue Foch</placeName>
-              
-        
-              <location>
-                <geo>48,873611111111 2,2886111111111</geo>
-              </location>
-              
-      
-            </settlement>
             
   
           </death>
@@ -338326,15 +339101,6 @@
             <date when-iso="1877-01-01">1877</date>
             
       
-            <settlement key="15260">
-              
-        
-              <placeName type="pref">Twerton</placeName>
-              
-      
-            </settlement>
-            
-      
             <settlement key="866">
               
         
@@ -338358,10 +339124,15 @@
             <date when-iso="1950-05-31">1950-05-31</date>
             
       
-            <settlement key="15260">
+            <settlement key="649104">
               
         
-              <placeName type="pref">Twerton</placeName>
+              <placeName type="pref">Tiverton</placeName>
+              
+        
+              <location>
+                <geo>50,903 -3,488</geo>
+              </location>
               
       
             </settlement>
@@ -340684,18 +341455,9 @@
         
               <placeName type="pref">Bordeaux</placeName>
               
-      
-            </settlement>
-            
-      
-            <settlement key="43823">
-              
-        
-              <placeName type="pref">Bordeaux</placeName>
-              
         
               <location>
-                <geo>44,84044 0,5805</geo>
+                <geo>44,84044 -0,5805</geo>
               </location>
               
       
@@ -356142,6 +356904,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/439452</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb13863.html</idno>
+          
 
           <listEvent>
             
@@ -356225,6 +356990,36 @@
               
         
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79203#1903-05-15</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
               
     
             </event>
@@ -362352,6 +363147,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/439449</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb13353.html</idno>
+          
 
           <listEvent>
             
@@ -365831,6 +366629,36 @@
             </event>
             
     
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+              
+    
+            </event>
+            
+    
             <event n="Theateraufführung" key="250365" when-iso="1910-06-25">
               
         
@@ -367115,6 +367943,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/444043</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb13143.html</idno>
           
 
           <listEvent>
@@ -371515,6 +372346,24 @@
             </event>
             
     
+            <event n="Klavierkonzert" key="209533" when-iso="1908-11-26">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Klavierkonzert Moriz Rosenthal, 26.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209533/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209533.html</idno>
+              
+    
+            </event>
+            
+    
             <event n="Generalprobe" key="209552" when-iso="1909-03-04">
               
         
@@ -372082,6 +372931,24 @@
               
         
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb245881.html</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Klavierkonzert" key="209533" when-iso="1908-11-26">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Klavierkonzert Moriz Rosenthal, 26.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209533/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209533.html</idno>
               
     
             </event>
@@ -379548,6 +380415,36 @@
             </event>
             
     
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+              
+    
+            </event>
+            
+    
             <event n="Theaterpremiere" key="35113" when-iso="1904-12-12">
               
         
@@ -382554,6 +383451,36 @@
               
         
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79198#pmb464169</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
               
     
             </event>
@@ -393000,6 +393927,9 @@
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630791/</idno>
               
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630791.html</idno>
+              
     
             </event>
             
@@ -396297,6 +397227,36 @@
             </event>
             
     
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+              
+    
+            </event>
+            
+    
             <event n="Theaterpremiere" key="35113" when-iso="1904-12-12">
               
         
@@ -398227,6 +399187,24 @@
               
         
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209952.html</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="209966" when-iso="1918-11-22">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Neueinstudierung von Anatol, 22.11.1918</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209966/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209966.html</idno>
               
     
             </event>
@@ -405473,16 +406451,19 @@
             </event>
             
     
-            <event n="Theateraufführung" key="46078" when-iso="1906-02-26">
+            <event n="Theateraufführung" key="46078" when-iso="1906-02-20">
               
         
               <desc n="1256">mitwirkend</desc>
               
         
-              <label>Aufführung von Ödipus und die Sphinx, 26.2.1906</label>
+              <label>Aufführung von Ödipus und die Sphinx, 20.2.1906</label>
               
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/46078/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209416/</idno>
               
         
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb46078.html</idno>
@@ -408307,6 +409288,36 @@
               
         
               <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb182270.html</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
               
     
             </event>
@@ -416259,6 +417270,36 @@
               
         
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18991217&amp;seite=1#burgtheater-der-verschwender</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
               
     
             </event>
@@ -430409,6 +431450,36 @@
             </event>
             
     
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+              
+    
+            </event>
+            
+    
             <event n="Theateraufführung" key="250365" when-iso="1910-06-25">
               
         
@@ -432740,6 +433811,24 @@
             </event>
             
     
+            <event n="Klavierkonzert" key="209533" when-iso="1908-11-26">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Klavierkonzert Moriz Rosenthal, 26.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209533/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209533.html</idno>
+              
+    
+            </event>
+            
+    
             <event n="Orchesterkonzert" key="248168" when-iso="1909-01-07">
               
         
@@ -434803,16 +435892,19 @@
             </event>
             
     
-            <event n="Theateraufführung" key="46078" when-iso="1906-02-26">
+            <event n="Theateraufführung" key="46078" when-iso="1906-02-20">
               
         
               <desc n="1256">mitwirkend</desc>
               
         
-              <label>Aufführung von Ödipus und die Sphinx, 26.2.1906</label>
+              <label>Aufführung von Ödipus und die Sphinx, 20.2.1906</label>
               
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/46078/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209416/</idno>
               
         
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb46078.html</idno>
@@ -438480,143 +439572,6 @@
             
     
             <graphic url="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Pauline_S%C3%A1ndor%2C_Princess_Metternich%2C_by_Franz_Xavier_Winterhalter.jpg/250px-Pauline_S%C3%A1ndor%2C_Princess_Metternich%2C_by_Franz_Xavier_Winterhalter.jpg"/>
-            
-
-          </figure>
-          
-
-        </person>
-        <person xml:id="pmb12228">
-          
-  
-          <persName>
-            
-      
-            <forename>Felix</forename>
-            
-      
-            <surname>Mendelssohn Bartholdy</surname>
-            
-  
-          </persName>
-          
-  
-          <birth>
-            
-    
-            <date when-iso="1809-02-03">1809-02-03</date>
-            
-      
-            <settlement key="506">
-              
-        
-              <placeName type="pref">Hamburg</placeName>
-              
-        
-              <location>
-                <geo>53,55055 9,993333</geo>
-              </location>
-              
-      
-            </settlement>
-            
-  
-          </birth>
-            
-  
-          <death>
-            
-    
-            <date when-iso="1847-11-04">1847-11-04</date>
-            
-      
-            <settlement key="864">
-              
-        
-              <placeName type="pref">Leipzig</placeName>
-              
-        
-              <location>
-                <geo>51,33962 12,37129</geo>
-              </location>
-              
-      
-            </settlement>
-            
-  
-          </death>
-          
-  
-          <sex value="male"/>
-          
-  
-          <occupation key="129">Komponist/Komponistin</occupation>
-          
-  
-          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/12228/</idno>
-          
-  
-          <idno type="URL" subtype="gnd">https://d-nb.info/gnd/118580779</idno>
-          
-  
-          <idno type="URL" subtype="schnitzler-bahr">https://schnitzler-bahr.acdh.oeaw.ac.at/pmb12228.html</idno>
-          
-  
-          <idno type="URL" subtype="fackel">https://fackel.oeaw.ac.at/?p=fackelp50077</idno>
-          
-  
-          <idno type="URL" subtype="wikidata">http://www.wikidata.org/entity/Q46096</idno>
-          
-  
-          <idno type="URL" subtype="wikipedia">https://de.wikipedia.org/wiki/Felix_Mendelssohn_Bartholdy</idno>
-          
-  
-          <idno type="URL" subtype="hanslick-online">https://hanslick.acdh.oeaw.ac.at/hsl_person_id_21.html</idno>
-          
-  
-          <idno type="URL" subtype="wiengeschichtewiki">https://www.geschichtewiki.wien.gv.at/Special:URIResolver/?curid=33160</idno>
-          
-  
-          <idno type="URL" subtype="bahr-textverzeichnis">https://bahr-textverzeichnis.acdh.oeaw.ac.at/pmb12228.html</idno>
-          
-  
-          <idno type="URL" subtype="zweig-digital">https://www.stefanzweig.digital/o:szd.personen/sdef:TEI/get#SZDPER.937</idno>
-          
-  
-          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb12228.html</idno>
-          
-  
-          <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/person/655bb6b40080658502c551fc</idno>
-          
-  
-          <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb12228.html</idno>
-          
-  
-          <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb12228.html</idno>
-          
-
-          <listBibl>
-            
-    
-            <bibl type="collections" n="84">Aufführungen des Burgtheaters 1850–1945</bibl>
-            
-    
-            <bibl type="collections" n="30">Hanslick Online</bibl>
-            
-    
-            <bibl type="collections" n="12">Karl Kraus: Die Fackel</bibl>
-            
-    
-            <bibl type="collections" n="34">Stefan Zweig digital</bibl>
-            
-
-          </listBibl>
-          
-
-          <figure>
-            
-    
-            <graphic url="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Felix_Mendelssohn_Bartholdy.jpg/250px-Felix_Mendelssohn_Bartholdy.jpg"/>
             
 
           </figure>
@@ -463010,6 +463965,24 @@
             </event>
             
     
+            <event n="Theateraufführung" key="209532" when-iso="1908-11-25">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von 2 × 2 = 5, 25.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209532/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209532.html</idno>
+              
+    
+            </event>
+            
+    
             <event n="Arrangierprobe" key="247891" when-iso="1908-12-28">
               
         
@@ -465526,6 +466499,27 @@
               
         
               <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb35179.html</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Klavierkonzert" key="209535" when-iso="1908-11-28">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Klavierkonzert von Ernst von Dohnányi, 28.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209535/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209535.html</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209535.html</idno>
               
     
             </event>
@@ -468728,6 +469722,36 @@
               
         
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79193#pmb463950</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
               
     
             </event>
@@ -474163,6 +475187,9 @@
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630801/</idno>
               
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630801.html</idno>
+              
     
             </event>
             
@@ -474894,6 +475921,24 @@
               
         
               <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb145196.html</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Klavierkonzert" key="209533" when-iso="1908-11-26">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Klavierkonzert Moriz Rosenthal, 26.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209533/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209533.html</idno>
               
     
             </event>
@@ -481841,6 +482886,36 @@
             </event>
             
     
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+              
+    
+            </event>
+            
+    
             <event n="Theateraufführung" key="468108" when-iso="1907-04-30">
               
         
@@ -488656,6 +489731,36 @@
             </event>
             
     
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+              
+    
+            </event>
+            
+    
             <event n="Theateraufführung" key="466005" when-iso="1905-03-20">
               
         
@@ -491086,6 +492191,9 @@
           <persName type="legacy-name-merge">Dohnanyi-Galafrès, Elsa von</persName>
           
   
+          <persName type="legacy-name-merge">Salafrés, ??</persName>
+          
+  
           <birth>
             
     
@@ -491150,6 +492258,9 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/337383/</idno>
           
   
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/338619/</idno>
+          
+  
           <idno type="URL" subtype="gnd">https://d-nb.info/gnd/117032565</idno>
           
   
@@ -491178,6 +492289,9 @@
           
   
           <idno type="URL" subtype="dla-marbach">https://www.dla-marbach.de/find/opac/id/PE00074898</idno>
+          
+  
+          <idno type="URL" subtype="dla-marbach">https://www.dla-marbach.de/find/opac/id/PE00085835</idno>
           
   
           <idno type="URL" subtype="schnitzler-tagebuch">https://schnitzler-tagebuch.acdh.oeaw.ac.at/pmb11394.html</idno>
@@ -491223,6 +492337,24 @@
               
         
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209381.html</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="209532" when-iso="1908-11-25">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von 2 × 2 = 5, 25.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209532/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209532.html</idno>
               
     
             </event>
@@ -491360,7 +492492,7 @@
           </listBibl>
           
   
-          <note type="references"> None  </note>
+          <note type="references"> None   </note>
           
 
           <figure>
@@ -495951,6 +497083,24 @@
             </event>
             
     
+            <event n="Theateraufführung" key="209532" when-iso="1908-11-25">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von 2 × 2 = 5, 25.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209532/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209532.html</idno>
+              
+    
+            </event>
+            
+    
             <event n="Arrangierprobe" key="247891" when-iso="1908-12-28">
               
         
@@ -498334,7 +499484,7 @@
               <desc n="1256">mitwirkend</desc>
               
         
-              <label>Klavierkonzert Ernst von Dohnányi, 28.11.1908</label>
+              <label>Klavierkonzert von Ernst von Dohnányi, 28.11.1908</label>
               
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209535/</idno>
@@ -510461,13 +511611,22 @@
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/46933/</idno>
               
         
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/471267/</idno>
+              
+        
               <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/6679a234cd334071f717b6b6</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/6679a25acd334071f717b9eb</idno>
               
         
               <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb46933.html</idno>
               
         
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19100915&amp;seite=1#burgtheater-die-tochter-der-semiramis-liebelei</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19100915&amp;seite=1#burgtheater-liebelei</idno>
               
     
             </event>
@@ -516568,6 +517727,9 @@
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630791/</idno>
               
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630791.html</idno>
+              
     
             </event>
             
@@ -516600,6 +517762,9 @@
               
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630801/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630801.html</idno>
               
     
             </event>
@@ -517161,6 +518326,45 @@
               
         
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb53022.html</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Klavierkonzert" key="209533" when-iso="1908-11-26">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Klavierkonzert Moriz Rosenthal, 26.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209533/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209533.html</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Klavierkonzert" key="209535" when-iso="1908-11-28">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Klavierkonzert von Ernst von Dohnányi, 28.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209535/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209535.html</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209535.html</idno>
               
     
             </event>
@@ -518708,6 +519912,9 @@
           <sex value="male"/>
           
   
+          <occupation key="90">Schriftsteller/Schriftstellerin</occupation>
+          
+  
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/10854/</idno>
           
   
@@ -518796,9 +520003,6 @@
             
 
           </listBibl>
-          
-  
-          <note type="references"> </note>
           
 
           <figure>
@@ -526368,6 +527572,36 @@
               
         
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79198#pmb464169</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
               
     
             </event>
@@ -540857,7 +542091,7 @@
             <settlement key="61125">
               
         
-              <placeName type="pref">Eger</placeName>
+              <placeName type="pref">Cheb</placeName>
               
         
               <location>
@@ -541901,6 +543135,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/454289</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb9803.html</idno>
           
 
           <listEvent>
@@ -582024,6 +583261,63 @@
           <listEvent>
             
     
+            <event n="Theateraufführung" key="209341" when-iso="1904-11-14">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von Traumulus, 14.11.1904</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209341/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209341.html</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="209342" when-iso="1904-11-15">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von Die Frau vom Meer, 15.11.1904</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209342/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209342.html</idno>
+              
+        
+              <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79232</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="209343" when-iso="1904-11-17">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von Florian Geyer, 17.11.1904</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209343/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209343.html</idno>
+              
+    
+            </event>
+            
+    
             <event n="Theateraufführung" key="639129" when-iso="1905-05-30">
               
         
@@ -583634,6 +584928,36 @@
               
         
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79193#pmb463950</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
               
     
             </event>
@@ -595484,9 +596808,6 @@
           
   
           <idno type="URL" subtype="wiener-rundschau">https://acdh-oeaw.github.io/wiener-rundschau-static/wr-person-0127</idno>
-          
-  
-          <idno type="URL" subtype="dla-marbach">https://www.dla-marbach.de/find/opac/id/PE00086045</idno>
           
   
           <idno type="URL" subtype="dla-marbach">https://www.dla-marbach.de/find/opac/id/PE00013952</idno>
@@ -608238,7 +609559,7 @@
             <settlement key="61125">
               
         
-              <placeName type="pref">Eger</placeName>
+              <placeName type="pref">Cheb</placeName>
               
         
               <location>
@@ -608503,6 +609824,24 @@
           
 
           <listEvent>
+            
+    
+            <event n="Theateraufführung" key="209532" when-iso="1908-11-25">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von 2 × 2 = 5, 25.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209532/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209532.html</idno>
+              
+    
+            </event>
             
     
             <event n="Theaterpremiere" key="47397" when-iso="1912-02-10">
@@ -612276,6 +613615,36 @@
               
         
               <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/78321#pmb209016|https://ibsenstage.hf.uio.no/pages/event/94940#pmb209016</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
               
     
             </event>
@@ -617490,6 +618859,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/443591</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb4704.html</idno>
+          
 
           <listEvent>
             
@@ -618448,6 +619820,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/443909</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb4538.html</idno>
           
 
           <listEvent>
@@ -634658,6 +636033,24 @@
           <listEvent>
             
     
+            <event n="Theateraufführung" key="209532" when-iso="1908-11-25">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Aufführung von 2 × 2 = 5, 25.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209532/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209532.html</idno>
+              
+    
+            </event>
+            
+    
             <event n="Theateruraufführung" key="35215" when-iso="1909-01-05">
               
         
@@ -646598,6 +647991,36 @@
     
             </event>
             
+    
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+              
+    
+            </event>
+            
 
           </listEvent>
           
@@ -656893,6 +658316,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/437919</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb2556.html</idno>
+          
 
           <listEvent>
             
@@ -658214,6 +659640,24 @@
             </event>
             
     
+            <event n="Klavierkonzert" key="209533" when-iso="1908-11-26">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Klavierkonzert Moriz Rosenthal, 26.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209533/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209533.html</idno>
+              
+    
+            </event>
+            
+    
             <event n="Private Lesung" key="46528" when-iso="1909-11-01">
               
         
@@ -658840,6 +660284,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/440850</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb2484.html</idno>
           
 
           <listEvent>
@@ -668043,6 +669490,9 @@
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/444041</idno>
           
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb2303.html</idno>
+          
 
           <affiliation when-iso="1906-01-01">
             
@@ -668637,16 +670087,19 @@
             </event>
             
     
-            <event n="Theateraufführung" key="46078" when-iso="1906-02-26">
+            <event n="Theateraufführung" key="46078" when-iso="1906-02-20">
               
         
               <desc n="1256">mitwirkend</desc>
               
         
-              <label>Aufführung von Ödipus und die Sphinx, 26.2.1906</label>
+              <label>Aufführung von Ödipus und die Sphinx, 20.2.1906</label>
               
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/46078/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209416/</idno>
               
         
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb46078.html</idno>
@@ -668972,6 +670425,24 @@
             </event>
             
     
+            <event n="Klavierkonzert" key="209533" when-iso="1908-11-26">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Klavierkonzert Moriz Rosenthal, 26.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209533/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209533.html</idno>
+              
+    
+            </event>
+            
+    
             <event n="Generalprobe" key="209552" when-iso="1909-03-04">
               
         
@@ -669189,6 +670660,9 @@
           <persName type="legacy-name-merge">Hajek, Markus</persName>
           
   
+          <persName type="legacy-name-merge">Hajek, ??</persName>
+          
+  
           <birth>
             
     
@@ -669250,6 +670724,9 @@
           <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/160365/</idno>
           
   
+          <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/337670/</idno>
+          
+  
           <idno type="URL" subtype="gnd">https://d-nb.info/gnd/143163604</idno>
           
   
@@ -669278,6 +670755,9 @@
           
   
           <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb2284.html</idno>
+          
+  
+          <idno type="URL" subtype="dla-marbach">https://www.dla-marbach.de/find/opac/id/PE00084086</idno>
           
   
           <idno type="URL" subtype="dla-marbach">https://www.dla-marbach.de/find/opac/id/PE00096632</idno>
@@ -670069,6 +671549,9 @@
           
   
           <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/contributor/442208</idno>
+          
+  
+          <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb2256.html</idno>
           
 
           <affiliation>
@@ -671837,13 +673320,22 @@
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/46933/</idno>
               
         
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/471267/</idno>
+              
+        
               <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/6679a234cd334071f717b6b6</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/6679a25acd334071f717b9eb</idno>
               
         
               <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb46933.html</idno>
               
         
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19100915&amp;seite=1#burgtheater-die-tochter-der-semiramis-liebelei</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19100915&amp;seite=1#burgtheater-liebelei</idno>
               
     
             </event>
@@ -672518,6 +674010,36 @@
               
         
               <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=18991125&amp;seite=1#burgtheater-liebelei-2</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1256">mitwirkend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
               
     
             </event>
@@ -677143,6 +678665,36 @@
             </event>
             
     
+            <event n="Theateruraufführung" key="209302" when-iso="1903-11-21">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Uraufführung von Novella d’Andrea, 21.11.1903</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209302/</idno>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/296760/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="burgtheater">https://kulturerbe.burgtheater.at/event/65c61b02d3ced60fbe1e6ab8</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209302.html</idno>
+              
+        
+              <idno type="URL" subtype="anno-theaterzettel">https://anno.onb.ac.at/cgi-content/anno?aid=bth&amp;datum=19031121&amp;seite=1#burgtheater-novella-d-andrea</idno>
+              
+    
+            </event>
+            
+    
             <event n="Theateraufführung" key="185201" when-iso="1903-12-10">
               
         
@@ -677947,6 +679499,24 @@
             </event>
             
     
+            <event n="Puppenspiel" key="209441" when-iso="1906-08-19">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Puppenspiel Brann, 19.8.1906</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209441/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209441.html</idno>
+              
+    
+            </event>
+            
+    
             <event n="Theateraufführung" key="209442" when-iso="1906-08-25">
               
         
@@ -678553,7 +680123,7 @@
               <desc n="1370">teilnehmend</desc>
               
         
-              <label>Klavierkonzert Ernst von Dohnányi, 28.11.1908</label>
+              <label>Klavierkonzert von Ernst von Dohnányi, 28.11.1908</label>
               
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209535/</idno>
@@ -678563,6 +680133,24 @@
               
         
               <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209535.html</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Vorlesung" key="47592" when-iso="1908-11-29">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Heine-Feier des Vereins für Kunst und Kultur, 29.11.1908</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/47592/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb47592.html</idno>
               
     
             </event>
@@ -680762,6 +682350,24 @@
               
         
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb266857.html</idno>
+              
+    
+            </event>
+            
+    
+            <event n="Theateraufführung" key="209966" when-iso="1918-11-22">
+              
+        
+              <desc n="1370">teilnehmend</desc>
+              
+        
+              <label>Neueinstudierung von Anatol, 22.11.1918</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209966/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209966.html</idno>
               
     
             </event>
@@ -729761,6 +731367,9 @@
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630791/</idno>
               
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630791.html</idno>
+              
     
             </event>
             
@@ -730459,6 +732068,9 @@
               
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630801/</idno>
+              
+        
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630801.html</idno>
               
     
             </event>
@@ -742391,6 +744003,9 @@
         
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209342.html</idno>
               
+        
+              <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79232</idno>
+              
     
             </event>
             
@@ -745353,19 +746968,22 @@
             </event>
             
     
-            <event n="Theateraufführung" key="209416" when-iso="1906-02-20">
+            <event n="Theateraufführung" key="46078" when-iso="1906-02-20">
               
         
               <desc n="1370">teilnehmend</desc>
               
         
-              <label>Aufführung von Oedipus und die Sphinx, 20.2.1906</label>
+              <label>Aufführung von Ödipus und die Sphinx, 20.2.1906</label>
+              
+        
+              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/46078/</idno>
               
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209416/</idno>
               
         
-              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209416.html</idno>
+              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb46078.html</idno>
               
     
             </event>
@@ -745516,24 +747134,6 @@
               
         
               <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb46073.html</idno>
-              
-    
-            </event>
-            
-    
-            <event n="Theateraufführung" key="46078" when-iso="1906-02-26">
-              
-        
-              <desc n="1370">teilnehmend</desc>
-              
-        
-              <label>Aufführung von Ödipus und die Sphinx, 26.2.1906</label>
-              
-        
-              <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/46078/</idno>
-              
-        
-              <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb46078.html</idno>
               
     
             </event>
@@ -750819,7 +752419,7 @@
               <desc n="1370">teilnehmend</desc>
               
         
-              <label>Aufführung von Der Krampus. Lustspiel in drei Aufzügen, Die tiefe Natur. Ein Akt, 24.11.1908</label>
+              <label>Aufführung von Der Krampus; Die tiefe Natur, 24.11.1908</label>
               
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209531/</idno>
@@ -750930,7 +752530,7 @@
               <desc n="1370">teilnehmend</desc>
               
         
-              <label>Klavierkonzert Ernst von Dohnányi, 28.11.1908</label>
+              <label>Klavierkonzert von Ernst von Dohnányi, 28.11.1908</label>
               
         
               <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209535/</idno>
