@@ -12,7 +12,7 @@
            </sourceDesc>
         </fileDesc>
        <revisionDesc>
-          <change when-iso="2026-12-14">serialized</change>
+          <change when-iso="2026-12-18">serialized</change>
        </revisionDesc>
     </teiHeader>
     <text>
@@ -65803,6 +65803,7 @@
     </event><event xml:id="pmb630791" when-iso="1898-07-28">
         <eventName n="Private Lesung">Private Lesung von Der Tod Georgs [3. Kapitel], 28.7.1898</eventName>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630791/</idno>
+    <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630791.html</idno>
     <listBibl>
     <bibl type="collections" n="24">manually created entity</bibl>
 </listBibl>
@@ -66922,6 +66923,7 @@
     </event><event xml:id="pmb630801" when-iso="1898-10-30">
         <eventName n="Private Lesung">Private Lesung von Der Abenteurer und die Sängerin, 30.10.1898</eventName>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/630801/</idno>
+    <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb630801.html</idno>
     <listBibl>
     <bibl type="collections" n="24">manually created entity</bibl>
 </listBibl>
@@ -83940,7 +83942,7 @@
     <note type="references">None</note>
         <listBibl>
             <bibl>
-                <title key="pmb29981">Novella d’Andrea</title>
+                <title key="pmb29981">Novella d’Andrea. Schauspiel in vier Akten</title>
                 <note type="relation-type">ist Uraufführung von</note>
             </bibl>
             <bibl>
@@ -83954,6 +83956,69 @@
             </person>
             <person role="hat teilnehmend">
                 <persName key="pmb10815">Bahr, Hermann</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb2173">Schnitzler, Olga</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb12701">Schnitzler, Louise</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11610">Hartmann, Ernst</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2850">Hohenfels, Stella</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb10752">Albach-Retty, Rosa</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11851">Kainz, Josef</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12498">Reimers, Georg</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12948">Thimig, Hugo</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12595">Römpler, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb5320">Wilbrandt-Baudius, Auguste</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb13863">Baumgartner, Karl</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb16458">Frank, Eugen</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12971">Tressler, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12399">Paulsen, Max</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb154088">Wanka, Otto</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb13180">Zeska, Carl von</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11438">Gimnig, Oskar</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb7528">Gregori, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2249">Korff, Arnold</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb113851">Kracher, Ferdinand</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb154230">Schulz, Antonie</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -86983,6 +87048,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
             </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb7565">Grunwald, Willy</persName>
+            </person>
         </listPerson>
         <listPlace>
             <place>
@@ -87037,6 +87105,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         </note>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209342/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209342.html</idno>
+    <idno type="URL" subtype="ibsenstage">https://ibsenstage.hf.uio.no/pages/event/79232</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
 </listBibl>
@@ -87049,6 +87118,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb7565">Grunwald, Willy</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -87116,6 +87188,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb7565">Grunwald, Willy</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -89127,7 +89202,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb147280">Ein Sommernachtstraum</title>
+                <title key="pmb649209">Ein Sommernachtstraum</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -92436,8 +92511,8 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
                 </location>
             </place>
         </listPlace>
-    </event><event xml:id="pmb209416" when-iso="1906-02-20">
-        <eventName n="Theateraufführung">Aufführung von Oedipus und die Sphinx, 20.2.1906</eventName>
+    </event><event xml:id="pmb46078" when-iso="1906-02-20">
+        <eventName n="Theateraufführung">Aufführung von Ödipus und die Sphinx, 20.2.1906</eventName>
         <note type="listorg">
             <listOrg>
                 <org role="veranstaltet von">
@@ -92445,8 +92520,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
                 </org>
             </listOrg>
         </note>
+    <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/46078/</idno>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209416/</idno>
-    <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209416.html</idno>
+    <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb46078.html</idno>
     <listBibl>
     <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
 </listBibl>
@@ -92459,6 +92535,15 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12618">Sandrock, Adele</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb12274">Moissi, Alexander</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb2299">Sorma, Agnes</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -92779,48 +92864,6 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
                 <placeName role="veranstaltet in" key="pmb18">Lessing-Theater</placeName>
                 <location>
                     <geo>52,5225 13,376389</geo>
-                </location>
-            </place>
-        </listPlace>
-    </event><event xml:id="pmb46078" when-iso="1906-02-26">
-        <eventName n="Theateraufführung">Aufführung von Ödipus und die Sphinx, 26.2.1906</eventName>
-        <note type="listorg">
-            <listOrg>
-                <org role="veranstaltet von">
-                    <orgName key="pmb35597">Deutsches Theater Berlin</orgName>
-                </org>
-            </listOrg>
-        </note>
-    <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/46078/</idno>
-    <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb46078.html</idno>
-    <listBibl>
-    <bibl type="collections" n="44">Arthur Schnitzler – Kulturveranstaltungen</bibl>
-</listBibl>
-        <listBibl>
-            <bibl>
-                <title key="pmb31189">Oedipus und die Sphinx. Tragödie in drei Aufzügen</title>
-                <note type="relation-type">ist Aufführung von</note>
-            </bibl>
-        </listBibl>
-        <listPerson>
-            <person role="hat teilnehmend">
-                <persName key="pmb2121">Schnitzler, Arthur</persName>
-            </person>
-            <person role="hat mitwirkend">
-                <persName key="pmb12618">Sandrock, Adele</persName>
-            </person>
-            <person role="hat mitwirkend">
-                <persName key="pmb12274">Moissi, Alexander</persName>
-            </person>
-            <person role="hat mitwirkend">
-                <persName key="pmb2299">Sorma, Agnes</persName>
-            </person>
-        </listPerson>
-        <listPlace>
-            <place>
-                <placeName role="veranstaltet in" key="pmb3">Deutsches Theater Berlin</placeName>
-                <location>
-                    <geo>52,524444 13,382222</geo>
                 </location>
             </place>
         </listPlace>
@@ -94540,6 +94583,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             </person>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb2173">Schnitzler, Olga</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -101343,7 +101389,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             </place>
         </listPlace>
     </event><event xml:id="pmb209531" when-iso="1908-11-24">
-        <eventName n="Theateraufführung">Aufführung von Der Krampus. Lustspiel in drei Aufzügen, Die tiefe Natur. Ein Akt, 24.11.1908</eventName>
+        <eventName n="Theateraufführung">Aufführung von Der Krampus; Die tiefe Natur, 24.11.1908</eventName>
         <note type="listorg">
             <listOrg>
                 <org role="veranstaltet von">
@@ -101395,13 +101441,46 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb31985">2 × 2 = 5</title>
+                <title key="pmb31985">2 × 2 = 5. Satyrspiel in vier Aufzügen</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11224">Edthofer, Anton</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb6041">Askonas, Paul</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb154011">Nemé, Ernestine</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb17831">Hannemann, Käthe</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11981">Kramer, Leopold</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb18489">Homma, Hans</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb17109">Glöckner, Josefine</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb3341">Thaller, Kathi</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb11394">Galafrès, Elsa Marguerite</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb154015">Föry, Elsa</persName>
+            </person>
+            <person role="hat mitwirkend">
+                <persName key="pmb120689">Ehmann, Karl</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -101452,6 +101531,27 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             </person>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb2496">Kaufmann, Arthur</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb12335">Nedbal, Oskar</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb10863">Beer-Hofmann, Richard</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb2292">Hofmannsthal, Gertrude von</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb11740">Hofmannsthal, Hugo von</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb13055">Wassermann, Jakob</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb13058">Wassermann, Julie</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -101546,7 +101646,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             </place>
         </listPlace>
     </event><event xml:id="pmb209535" when-iso="1908-11-28">
-        <eventName n="Klavierkonzert">Klavierkonzert Ernst von Dohnányi, 28.11.1908</eventName>
+        <eventName n="Klavierkonzert">Klavierkonzert von Ernst von Dohnányi, 28.11.1908</eventName>
     <idno type="URL" subtype="pmb">https://pmb.acdh.oeaw.ac.at/entity/209535/</idno>
     <idno type="URL" subtype="schnitzler-kultur">https://schnitzler-kultur.acdh.oeaw.ac.at/pmb209535.html</idno>
     <idno type="URL" subtype="schnitzler-briefe">https://schnitzler-briefe.acdh.oeaw.ac.at/pmb209535.html</idno>
@@ -101562,6 +101662,12 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             </person>
             <person role="hat teilnehmend">
                 <persName key="pmb2173">Schnitzler, Olga</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb11910">Kerr, Alfred</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb10863">Beer-Hofmann, Richard</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -101604,6 +101710,9 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
             </person>
             <person role="hat mitwirkend">
                 <persName key="pmb11851">Kainz, Josef</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb2173">Schnitzler, Olga</persName>
             </person>
         </listPerson>
         <listPlace>
@@ -113610,7 +113719,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
                 <persName key="pmb9803">Schwanneke, Viktor</persName>
             </person>
             <person role="hat mitwirkend">
-                <persName key="pmb634537">von Jakobi, Bernhard</persName>
+                <persName key="pmb634537">Jakobi, Bernhard von</persName>
             </person>
             <person role="hat mitwirkend">
                 <persName key="pmb634509">Wolters, Winni</persName>
@@ -116891,7 +117000,7 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
 </listBibl>
         <listBibl>
             <bibl>
-                <title key="pmb31985">2 × 2 = 5</title>
+                <title key="pmb31985">2 × 2 = 5. Satyrspiel in vier Aufzügen</title>
                 <note type="relation-type">ist Aufführung von</note>
             </bibl>
         </listBibl>
@@ -135935,6 +136044,15 @@ https://anno.onb.ac.at/cgi-content/anno?aid=waz&amp;datum=19040309&amp;query=%22
         <listPerson>
             <person role="hat teilnehmend">
                 <persName key="pmb2121">Schnitzler, Arthur</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb2173">Schnitzler, Olga</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb12692">Schnitzler, Heinrich</persName>
+            </person>
+            <person role="hat teilnehmend">
+                <persName key="pmb21647">Marx, Paul</persName>
             </person>
         </listPerson>
         <listPlace>
