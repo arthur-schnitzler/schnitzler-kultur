@@ -8694,7 +8694,7 @@ var calendarData = [
     "name": "1. Generalprobe von Der Ruf des Lebens, 20.2.1906", "startDate": "1906-02-20", "id": "pmb237338.html", "type": "Generalprobe"
   },
   {
-    "name": "Aufführung von Oedipus und die Sphinx, 20.2.1906", "startDate": "1906-02-20", "id": "pmb209416.html", "type": "Theateraufführung"
+    "name": "Aufführung von Ödipus und die Sphinx, 20.2.1906", "startDate": "1906-02-20", "id": "pmb46078.html", "type": "Theateraufführung"
   },
   {
     "name": "Probe von Der Ruf des Lebens, 21.2.1906", "startDate": "1906-02-21", "id": "pmb237346.html", "type": "Probe"
@@ -8716,9 +8716,6 @@ var calendarData = [
   },
   {
     "name": "Aufführung von Der Ruf des Lebens, 25.2.1906", "startDate": "1906-02-25", "id": "pmb46073.html", "type": "Theateraufführung"
-  },
-  {
-    "name": "Aufführung von Ödipus und die Sphinx, 26.2.1906", "startDate": "1906-02-26", "id": "pmb46078.html", "type": "Theateraufführung"
   },
   {
     "name": "Symphonikerkonzert, 28.2.1906", "startDate": "1906-02-28", "id": "pmb237427.html", "type": "Sinfoniekonzert"
@@ -9561,7 +9558,7 @@ var calendarData = [
     "name": "Klavierkonzert Ernst von Dohnányi, 21.11.1908", "startDate": "1908-11-21", "id": "pmb209530.html", "type": "Klavierkonzert"
   },
   {
-    "name": "Aufführung von Der Krampus. Lustspiel in drei Aufzügen, Die tiefe Natur. Ein Akt, 24.11.1908", "startDate": "1908-11-24", "id": "pmb209531.html", "type": "Theateraufführung"
+    "name": "Aufführung von Der Krampus; Die tiefe Natur, 24.11.1908", "startDate": "1908-11-24", "id": "pmb209531.html", "type": "Theateraufführung"
   },
   {
     "name": "Aufführung von 2 × 2 = 5, 25.11.1908", "startDate": "1908-11-25", "id": "pmb209532.html", "type": "Theateraufführung"
@@ -9579,7 +9576,7 @@ var calendarData = [
     "name": "Generalprobe von Die verflixten Frauenzimmer, 27.11.1908", "startDate": "1908-11-27", "id": "pmb209534.html", "type": "Generalprobe"
   },
   {
-    "name": "Klavierkonzert Ernst von Dohnányi, 28.11.1908", "startDate": "1908-11-28", "id": "pmb209535.html", "type": "Klavierkonzert"
+    "name": "Klavierkonzert von Ernst von Dohnányi, 28.11.1908", "startDate": "1908-11-28", "id": "pmb209535.html", "type": "Klavierkonzert"
   },
   {
     "name": "Heine-Feier des Vereins für Kunst und Kultur, 29.11.1908", "startDate": "1908-11-29", "id": "pmb47592.html", "type": "Vorlesung"
